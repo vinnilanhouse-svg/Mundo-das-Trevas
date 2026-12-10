@@ -1571,5 +1571,938 @@
     "language": "pt-BR",
     "originalLanguage": "en",
     "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-boggans",
+    "title": "Boggans",
+    "sourceId": "c20-core",
+    "page": 88,
+    "original": "Boggans value hard work and hospitality above all things.",
+    "translation": "Os boggans valorizam o trabalho árduo e a hospitalidade acima de todas as coisas.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-eshu-exus",
+    "title": "Eshu / Exus",
+    "sourceId": "c20-core",
+    "page": 92,
+    "original": "Eshu take their name from the Yoruba trickster spirit, which also served as a messenger.",
+    "translation": "Os eshu recebem seu nome do espírito trapaceiro iorubá, que também servia como mensageiro.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-nockers",
+    "title": "Nockers",
+    "sourceId": "c20-core",
+    "page": 94,
+    "original": "Nockers are as well known for their cynicism and bitterness as they are for being master crafters.",
+    "translation": "Os nockers são tão conhecidos por seu cinismo e amargura quanto por serem mestres artesãos.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-pooka",
+    "title": "Pooka",
+    "sourceId": "c20-core",
+    "page": 98,
+    "original": "Jester, rapscallion, fool, annoying brat, ne’er-do-well, and even philosopher have all been terms used to describe pooka.",
+    "translation": "Bobo da corte, patife, tolo, pirralho irritante, imprestável e até filósofo são termos que já foram usados para descrever os pooka.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-redcaps",
+    "title": "Redcaps",
+    "sourceId": "c20-core",
+    "page": 100,
+    "original": "The Dreaming is full of nightmares, but redcaps are what fae children fear.",
+    "translation": "O Sonhar é cheio de pesadelos, mas são os redcaps que as crianças feéricas temem.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-satiros",
+    "title": "Sátiros",
+    "sourceId": "c20-core",
+    "page": 102,
+    "original": "For satyrs, however, the truest passion in life is passion, and they devote themselves to the pursuit of pleasure.",
+    "translation": "Para os sátiros, porém, a paixão mais verdadeira da vida é a própria paixão, e eles se dedicam à busca do prazer.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-sidhe-arcadianos",
+    "title": "Sidhe",
+    "sourceId": "c20-core",
+    "page": 106,
+    "original": "The commoner kiths were long ago trapped in the mortal world, left behind in Concordia while the nobles fled to Arcadia during the Shattering.",
+    "translation": "Os kiths plebeus ficaram presos no mundo mortal há muito tempo, deixados para trás em Concordia enquanto os nobres fugiam para Arcádia durante o Estilhaçamento.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-sluagh",
+    "title": "Sluagh",
+    "sourceId": "c20-core",
+    "page": 110,
+    "original": "Dark and mysterious, the sluagh are little understood, and truth be told, they prefer it that way.",
+    "translation": "Sombrios e misteriosos, os sluagh são pouco compreendidos e, para dizer a verdade, preferem assim.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-trolls",
+    "title": "Trolls",
+    "sourceId": "c20-core",
+    "page": 112,
+    "original": "Born of the dreams of warriors and guardians, trolls are the dauntless and dedicated stalwarts of the fae courts.",
+    "translation": "Nascidos dos sonhos de guerreiros e guardiões, os trolls são os defensores destemidos e dedicados das cortes feéricas.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-clurichaun",
+    "title": "Clurichaun",
+    "sourceId": "c20-core",
+    "page": 90,
+    "original": "The story of the leprechauns — little green-clad fairy folk hoarding gold at the end of the rainbow — comes from mortals’ distorted tales of the clurichaun.",
+    "translation": "A história dos leprechauns — pequenas fadas vestidas de verde que acumulam ouro no fim do arco-íris — vem dos relatos distorcidos dos mortais sobre os clurichaun.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-piskies-piskeys",
+    "title": "Piskies / Piskeys",
+    "sourceId": "c20-core",
+    "page": 96,
+    "original": "Nimble, quick, and able to blend in with any group, piskies have a reputation among the other kiths as being friendly and attentive, but difficult to get to know well.",
+    "translation": "Ágeis, rápidos e capazes de se misturar a qualquer grupo, os piskies têm, entre os outros kiths, a reputação de serem amigáveis e atenciosos, mas difíceis de conhecer bem.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-selkies",
+    "title": "Selkies",
+    "sourceId": "c20-core",
+    "page": 104,
+    "original": "Selkies are both seal and human, and are creatures of contradiction, at once playful and practical, shy and outspoken, loving and distant.",
+    "translation": "Os selkies são ao mesmo tempo focas e humanos, criaturas de contradições: brincalhões e práticos, tímidos e francos, amorosos e distantes.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-kith-beneficios-e-fraquezas-sidhe-outonais",
+    "title": "Sidhe outonais",
+    "sourceId": "c20-core",
+    "page": 108,
+    "original": "Fae history talks about the Shattering, when the gates to Arcadia slammed shut and the sidhe fled Concordia, leaving the commoners behind.",
+    "translation": "A história feérica fala do Estilhaçamento, quando os portões de Arcádia se fecharam abruptamente e os sidhe fugiram de Concordia, deixando os plebeus para trás.",
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "status": "Tradução do trecho citado; não é tradução oficial."
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-canotili",
+    "sourceId": "c20-core",
+    "page": 398,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Prop",
+    "translation": "Afinidade de Alçada: Acessório.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-inuas",
+    "sourceId": "c20-core",
+    "page": 398,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Fae",
+    "translation": "Afinidade de Alçada: Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-kachinas",
+    "sourceId": "c20-core",
+    "page": 399,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-may-may-gwya-shi",
+    "sourceId": "c20-core",
+    "page": 399,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Scene",
+    "translation": "Afinidade de Alçada: Cena.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-nanehi",
+    "sourceId": "c20-core",
+    "page": 400,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Fae",
+    "translation": "Afinidade de Alçada: Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-numuzoho",
+    "sourceId": "c20-core",
+    "page": 401,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-pugwis",
+    "sourceId": "c20-core",
+    "page": 401,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor",
+    "translation": "Afinidade de Alçada: Ator.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-gigantes-de-pedra-rock-giants",
+    "sourceId": "c20-core",
+    "page": 402,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-surems",
+    "sourceId": "c20-core",
+    "page": 403,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor",
+    "translation": "Afinidade de Alçada: Ator.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-tunghat",
+    "sourceId": "c20-core",
+    "page": 403,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-water-babies",
+    "sourceId": "c20-core",
+    "page": 403,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-yunwi-amaiyinehi",
+    "sourceId": "c20-core",
+    "page": 404,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-nunnehi-yunwi-tsunsdi",
+    "sourceId": "c20-core",
+    "page": 405,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Prop",
+    "translation": "Afinidade de Alçada: Acessório.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-vocacoes-menehune-alii",
+    "sourceId": "c20-core",
+    "page": 415,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Fae",
+    "translation": "Afinidade de Alçada: Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-vocacoes-menehune-kahuna",
+    "sourceId": "c20-core",
+    "page": 416,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-vocacoes-menehune-hana",
+    "sourceId": "c20-core",
+    "page": 416,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Prop",
+    "translation": "Afinidade de Alçada: Acessório.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-vocacoes-menehune-kokua",
+    "sourceId": "c20-core",
+    "page": 417,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor",
+    "translation": "Afinidade de Alçada: Ator.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-inanimae-glomes",
+    "sourceId": "c20-core",
+    "page": 440,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Sliver Affinity: Petros",
+    "translation": "Afinidade de Sliver: Petros.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-inanimae-kuberas",
+    "sourceId": "c20-core",
+    "page": 441,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Sliver Affinity: Verdage",
+    "translation": "Afinidade de Sliver: Verdage.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-inanimae-ondines",
+    "sourceId": "c20-core",
+    "page": 442,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Sliver Affinity: Aquis",
+    "translation": "Afinidade de Sliver: Aquis.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-inanimae-parosemes",
+    "sourceId": "c20-core",
+    "page": 443,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Sliver Affinity: Stratus",
+    "translation": "Afinidade de Sliver: Stratus.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-inanimae-solimonds",
+    "sourceId": "c20-core",
+    "page": 443,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Sliver Affinity: Pyros",
+    "translation": "Afinidade de Sliver: Pyros.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-gallain-inanimae-mannikins",
+    "sourceId": "c20-core",
+    "page": 444,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Sliver Affinity: None",
+    "translation": "Afinidade de Sliver: nenhuma.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-ghille-dhu",
+    "sourceId": "c20-core",
+    "page": 447,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-korred",
+    "sourceId": "c20-core",
+    "page": 448,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Fae",
+    "translation": "Afinidade de Alçada: Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-merfolk",
+    "sourceId": "c20-core",
+    "page": 448,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-morganed",
+    "sourceId": "c20-core",
+    "page": 449,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor",
+    "translation": "Afinidade de Alçada: Ator.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-oba",
+    "sourceId": "c20-core",
+    "page": 450,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Scene",
+    "translation": "Afinidade de Alçada: Cena.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-river-hags",
+    "sourceId": "c20-core",
+    "page": 451,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-wichtel",
+    "sourceId": "c20-core",
+    "page": 452,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Scene",
+    "translation": "Afinidade de Alçada: Cena.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-kith-opcoes-do-apendice-wolpertinger",
+    "sourceId": "c20-core",
+    "page": 452,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature",
+    "translation": "Afinidade de Alçada: Natureza.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-fu-hsi",
+    "sourceId": "c20-core",
+    "page": 426,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Wood",
+    "translation": "Fortuna elemental: Madeira.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-hanumen",
+    "sourceId": "c20-core",
+    "page": 427,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Earth",
+    "translation": "Fortuna elemental: Terra.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-heng-po",
+    "sourceId": "c20-core",
+    "page": 427,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Water",
+    "translation": "Fortuna elemental: Água.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-nyan",
+    "sourceId": "c20-core",
+    "page": 427,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Fire",
+    "translation": "Fortuna elemental: Fogo.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-tanuki",
+    "sourceId": "c20-core",
+    "page": 428,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Metal",
+    "translation": "Fortuna elemental: Metal.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-chu-ih-yu",
+    "sourceId": "c20-core",
+    "page": 428,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Metal",
+    "translation": "Fortuna elemental: Metal.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-chu-jung",
+    "sourceId": "c20-core",
+    "page": 428,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Fire",
+    "translation": "Fortuna elemental: Fogo.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-hou-chi",
+    "sourceId": "c20-core",
+    "page": 429,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Wood",
+    "translation": "Fortuna elemental: Madeira.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-komuko",
+    "sourceId": "c20-core",
+    "page": 430,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Earth",
+    "translation": "Fortuna elemental: Terra.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-suijen",
+    "sourceId": "c20-core",
+    "page": 430,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Fortune: Water",
+    "translation": "Fortuna elemental: Água.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-aithu",
+    "sourceId": "c20-core",
+    "page": 372,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Beguile: Aithu can enthrall a target with their enchanted voices.",
+    "translation": "Fascinar: aithu podem enfeitiçar um alvo com suas vozes encantadas.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-beasties",
+    "sourceId": "c20-core",
+    "page": 372,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Gaia’s Mercy: The appearance and acts of a beastie when in their true form are concealed by the Mists within an hour.",
+    "translation": "Misericórdia de Gaia: as Névoas ocultam a aparência e os atos de um beastie em sua forma verdadeira dentro de uma hora.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-bodachs",
+    "sourceId": "c20-core",
+    "page": 373,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Boneless: As long as it has a hole to squeeze through, a bodach can gain ingress.",
+    "translation": "Sem ossos: se houver uma abertura por onde se espremer, o bodach consegue entrar.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-boggarts",
+    "sourceId": "c20-core",
+    "page": 374,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Industrial Malice: Like their Kithain cousins, boggarts can accomplish any physical task in one-third the normal time.",
+    "translation": "Malícia industrial: como seus parentes Kithain, boggarts realizam tarefas físicas em um terço do tempo normal.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-bogies",
+    "sourceId": "c20-core",
+    "page": 374,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Darkspawn: Bogies have the ability to extrude a foul darkness from their bodies, typically by vomiting.",
+    "translation": "Cria da escuridão: bogies conseguem expelir uma escuridão repugnante do corpo, geralmente ao vomitar.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-ghasts",
+    "sourceId": "c20-core",
+    "page": 375,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Unarmed attacks made by ghasts receive a +2 bonus to accuracy, and always cause lethal damage.",
+    "translation": "Ataques desarmados de ghasts recebem bônus de +2 na precisão e sempre causam dano letal.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-goblins",
+    "sourceId": "c20-core",
+    "page": 376,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Gremlin Instinct: Unlike nockers, goblins cannot fix anything they did not build themselves.",
+    "translation": "Instinto gremlin: ao contrário dos nockers, goblins não conseguem consertar algo que não tenham construído.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-huakai-po",
+    "sourceId": "c20-core",
+    "page": 377,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Chosen Ones: The Fomorians work in mysterious ways, but they appear to reward their devoted followers.",
+    "translation": "Escolhidos: os Fomorianos agem de modos misteriosos, mas parecem recompensar seus seguidores devotados.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-kelpies",
+    "sourceId": "c20-core",
+    "page": 377,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Equine Form: By spending a point of Glamour, kelpies may shift into their natural shape.",
+    "translation": "Forma equina: ao gastar um ponto de Glamour, kelpies podem assumir sua forma natural.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-lurks",
+    "sourceId": "c20-core",
+    "page": 378,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Omnivorous Hunger: Lurks aren’t picky about their diets, and are capable of consuming anything they can fit in their mouths: Sticks, lithium batteries, kerosene lamps, small chimera, and mangled body parts are all valid food items for a lurk.",
+    "translation": "Fome onívora: lurks não são exigentes com a dieta e conseguem consumir qualquer coisa que caiba em suas bocas: gravetos, baterias de lítio, lamparinas, pequenas quimeras e partes de corpos são exemplos.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-mandragoras",
+    "sourceId": "c20-core",
+    "page": 379,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "She is safe from physical harm within it, and may regain Glamour at a rate of one point per week from the tree’s natural processes.",
+    "translation": "Dentro dela, está protegida contra dano físico e pode recuperar um ponto de Glamour por semana dos processos naturais da árvore.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-merrow",
+    "sourceId": "c20-core",
+    "page": 379,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Like merfolk, merrow gain special powers from their Apsara (p. 448).",
+    "translation": "Como os merfolk, merrow recebem poderes especiais de sua Apsara.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-nasties",
+    "sourceId": "c20-core",
+    "page": 380,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Satyrs can inspire revelry in their surroundings, but nasties can infect others with frenzy.",
+    "translation": "Sátiros inspiram celebração ao redor, mas nasties podem contagiar os outros com frenesi.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-night-hags",
+    "sourceId": "c20-core",
+    "page": 380,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Night hags possess the ability to prevent their sleeping victims from moving when they wake.",
+    "translation": "Night hags conseguem impedir que suas vítimas adormecidas se movam ao despertar.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-ogres",
+    "sourceId": "c20-core",
+    "page": 381,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Ogres are masters at discerning who is Thallain and who isn’t, simply by sniffing them.",
+    "translation": "Ogros são mestres em distinguir quem é Thallain apenas pelo cheiro.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-sevartal",
+    "sourceId": "c20-core",
+    "page": 381,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "At character creation, the Storyteller can give a sevartal an extra dot in any of their Social Attributes.",
+    "translation": "Na criação, o Narrador pode conceder ao sevartal um ponto adicional em qualquer Atributo Social.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-skinwalkers",
+    "sourceId": "c20-core",
+    "page": 382,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "After a skinwalker creates his first token, he gains an extra dot in all his Physical Attributes.",
+    "translation": "Após criar seu primeiro símbolo, um skinwalker ganha um ponto extra em todos os Atributos Físicos.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-spriggans",
+    "sourceId": "c20-core",
+    "page": 383,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Though they collect anything and everything, all spriggans have a certain item, usually something small and practical, they favor above all others.",
+    "translation": "Embora colecionem todo tipo de coisa, spriggans têm um objeto favorito, normalmente pequeno e útil.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-thallain-dons-e-vulnerabilidades-weeping-wights",
+    "sourceId": "c20-core",
+    "page": 383,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "A wight cannot botch Manipulation rolls.",
+    "translation": "Um wight não pode sofrer falha crítica em testes de Manipulação.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-acheri",
+    "sourceId": "c20-core",
+    "page": 387,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor or Fae",
+    "translation": "Afinidades de Alçada: Ator ou Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-aonides",
+    "sourceId": "c20-core",
+    "page": 387,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor or Prop",
+    "translation": "Afinidades de Alçada: Ator ou Acessório.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-fir-bholg",
+    "sourceId": "c20-core",
+    "page": 388,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature or Fae",
+    "translation": "Afinidades de Alçada: Natureza ou Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-fuath",
+    "sourceId": "c20-core",
+    "page": 388,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Nature or Fae",
+    "translation": "Afinidades de Alçada: Natureza ou Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-keremet",
+    "sourceId": "c20-core",
+    "page": 389,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor or Prop",
+    "translation": "Afinidades de Alçada: Ator ou Acessório.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-moir",
+    "sourceId": "c20-core",
+    "page": 390,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Actor or Fae",
+    "translation": "Afinidades de Alçada: Ator ou Fada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-naraka",
+    "sourceId": "c20-core",
+    "page": 391,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Affinity: Fae or Actor",
+    "translation": "Afinidades de Alçada: Fada ou Ator.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-nunnehi-e-menehune-medicine-mana-e-banalidade",
+    "sourceId": "c20-core",
+    "page": 418,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "The Menehune refer to Glamour as Mana — the life energy that flows through all things — and the Nunnehi call it Medicine.",
+    "translation": "Os Menehune chamam Glamour de Mana, a energia vital que flui por todas as coisas; os Nunnehi o chamam de Medicine.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-harvesting-colher-medicine-ou-mana",
+    "sourceId": "c20-core",
+    "page": 419,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "One point of Glamour is gained for each success.",
+    "translation": "Um ponto de Glamour é obtido por sucesso.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-raiding-extracao-predatoria",
+    "sourceId": "c20-core",
+    "page": 419,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Raiding can only be performed at any one source once per year.",
+    "translation": "Raiding só pode ser realizado na mesma fonte uma vez por ano.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-blessing-bencao-do-totem",
+    "sourceId": "c20-core",
+    "page": 419,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Five successes earns the character a dot of Glamour.",
+    "translation": "Cinco sucessos concedem à personagem um ponto permanente de Glamour.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-inanimae-cascas-e-banalidade",
+    "sourceId": "c20-core",
+    "page": 439,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Krofted begin with one dot in the Husk Background.",
+    "translation": "Krofted começam com um ponto no Antecedente Casca (Husk).",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-inanimae-harvesting-e-reaping",
+    "sourceId": "c20-core",
+    "page": 439,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Each success grants the inanimae a point of Glamour, but also taints her soul, resulting in a Nightmare die.",
+    "translation": "Cada sucesso concede ao Inanimae um ponto de Glamour, mas também macula sua alma e gera um dado de Pesadelo.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-inanimae-sonolencia",
+    "sourceId": "c20-core",
+    "page": 440,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "When an inanimae has a Banality rating that exceeds her Glamour rating, she runs the risk of falling into Somnolence.",
+    "translation": "Quando a Banalidade de um Inanimae supera seu Glamour, ele corre o risco de cair em Sonolência.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-inanimae-casca-criacao-e-experiencia",
+    "sourceId": "c20-core",
+    "page": 445,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Characters can acquire one secondary Sliver Affinity as long as it does not oppose the nature of their primary magic.",
+    "translation": "Personagens podem adquirir uma segunda afinidade de Sliver, desde que não se oponha à natureza de sua magia principal.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-inanimae-slivers-e-vantagens-iniciais",
+    "sourceId": "c20-core",
+    "page": 445,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Inanimae wield Slivers rather than Arts.",
+    "translation": "Inanimae usam Slivers em vez de Artes.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-criacao-chi-tao-e-yugen",
+    "sourceId": "c20-core",
+    "page": 424,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "All characters begin play with four dots of Willpower.",
+    "translation": "Todas as personagens começam com quatro pontos de Força de Vontade.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-hsien-mascara-de-shintai",
+    "sourceId": "c20-core",
+    "page": 423,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "Hsien have the ability to assume a terrifying form for but a split second: the form of their past glory.",
+    "translation": "Hsien conseguem assumir por um instante uma forma aterradora: a forma de sua glória passada.",
+    "status": "Tradução de consulta; não é tradução oficial"
+  },
+  {
+    "id": "mechanics-wiki-adhene-aria-e-manifestacao",
+    "sourceId": "c20-core",
+    "page": 385,
+    "language": "pt-BR",
+    "originalLanguage": "en",
+    "original": "They use the same Arts and Realms.",
+    "translation": "Eles usam as mesmas Artes e Alçadas.",
+    "status": "Tradução de consulta; não é tradução oficial"
   }
 ]

@@ -10,6 +10,7 @@ import { PowerDetails, PowerQuickFacts } from "./PowerDetails.jsx";
 import { FavoriteControl, usePersonalArchive } from "./PersonalArchive.jsx";
 import { referenceForRoute } from "./personal-archive.js";
 import { ExperienceCosts } from "./ExperienceCosts.jsx";
+import { wikiDirectories } from "./wiki-navigation.js";
 
 const categories = [
   {
@@ -156,6 +157,7 @@ export function SystemLibrary({ system, route }) {
               </a>
             ))}
           </div>
+          <WikiDirectory system={system} />
         </>
       ) : categorySlug === "documentos" ? (
         <DocumentReader system={system} route={route} />
@@ -183,6 +185,9 @@ export function SystemLibrary({ system, route }) {
           <h2 className="library-heading">
             {category.name} — <SystemLabel system={system} />
           </h2>
+          {category.key === "mechanics" && !sectionSlug && (
+            <WikiDirectory system={system} />
+          )}
           {category.key === "sheet" && (
             <>
               <ExperienceCosts system={system} />
@@ -405,6 +410,27 @@ export function SystemLibrary({ system, route }) {
         </>
       )}
     </div>
+  );
+}
+function WikiDirectory({ system }) {
+  const entries = wikiDirectories(system);
+  if (!entries.length) return null;
+  return (
+    <section className="wiki-directory" aria-label="Wiki de mecânicas — identidades">
+      <h2>Identidades e suas mecânicas</h2>
+      <p>
+        Consulte benefícios, limitações e regras de cada grupo, com a fonte e
+        as páginas do PDF. Opções e variantes mantêm a identificação do livro.
+      </p>
+      <nav className="topic-summary" aria-label="Índices de identidades">
+        {entries.map((entry) => (
+          <a href={entry.href} key={entry.group}>
+            <strong>{entry.title}</strong>
+            <span>{entry.count} entradas →</span>
+          </a>
+        ))}
+      </nav>
+    </section>
   );
 }
 function ArcanoiDirectory({ system, base }) {

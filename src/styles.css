@@ -1738,6 +1738,12 @@ main {
   line-height: 1.8;
   margin-top: 7px;
 }
+.wiki-directory {
+  margin: 32px 0;
+}
+.wiki-directory > p {
+  line-height: 1.7;
+}
 .topic-summary {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
