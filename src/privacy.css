@@ -11,20 +11,14 @@
   font-family: "DM Sans", sans-serif;
 }
 .privacy-banner {
-  position: fixed;
-  z-index: 90;
-  left: 20px;
-  right: 20px;
-  bottom: 20px;
-  margin: 0 auto;
-  width: min(1120px, calc(100% - 40px));
+  margin: 32px auto;
+  width: 100%;
+  background: #0d1720;
   padding: 24px 28px;
   display: grid;
   grid-template-columns: minmax(0, 1fr) 360px;
   gap: 28px;
   align-items: center;
-  max-height: 65dvh;
-  overflow-y: auto;
 }
 .privacy-banner .eyebrow,
 .privacy-dialog .eyebrow {
@@ -179,9 +173,6 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
-body:has(.privacy-banner) .app-shell {
-  padding-bottom: 240px;
-}
 .portal-theme .privacy-page {
   max-width: 960px;
 }
@@ -272,18 +263,10 @@ body:has(.privacy-banner) .app-shell {
   .privacy-banner-actions {
     max-width: 500px;
   }
-  body:has(.privacy-banner) .app-shell {
-    padding-bottom: 340px;
-  }
 }
 @media (max-width: 480px) {
   .privacy-banner {
-    left: 10px;
-    right: 10px;
-    bottom: 10px;
-    width: calc(100% - 20px);
     padding: 19px;
-    max-height: 70dvh;
   }
   .privacy-banner h2 {
     font-size: 30px;
@@ -313,9 +296,6 @@ body:has(.privacy-banner) .app-shell {
   .privacy-table-wrap :is(th, td) {
     padding: 9px;
   }
-  body:has(.privacy-banner) .app-shell {
-    padding-bottom: 430px;
-  }
 }
 @media print {
   .privacy-banner,
@@ -323,8 +303,5 @@ body:has(.privacy-banner) .app-shell {
   .privacy-saved,
   .sheet-paper .privacy-choice {
     display: none !important;
-  }
-  body:has(.privacy-banner) .app-shell {
-    padding-bottom: 0 !important;
   }
 }

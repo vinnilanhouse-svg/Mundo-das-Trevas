@@ -1,6 +1,5 @@
-import React, { useMemo } from "react";
+import React from "react";
 import { getSheetLayout } from "./sheet-layout.js";
-import { createSheetReferences } from "./sheet-references.js";
 import { SheetEmblem } from "./SheetEmblem.jsx";
 import { SheetGlyph, SheetAstralScale } from "./SheetGlyph.jsx";
 
@@ -169,10 +168,9 @@ function SheetField({
   );
 }
 
-export function SheetPages({ system, values, onChange }) {
+export function SheetPages({ system, values, onChange, references }) {
   const layout = getSheetLayout(system);
   const illustrated = system.id !== "changeling";
-  const references = useMemo(() => createSheetReferences(system), [system]);
   return (
     <div
       className={`sheet-pages sheet-pages-${system.id}${illustrated ? " sheet-illustrated" : ""}`}

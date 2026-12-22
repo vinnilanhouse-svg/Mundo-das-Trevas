@@ -11,6 +11,7 @@ export function createAnalyticsRoutes(
     ["#", "/"],
     ["#/", "/"],
     ["#/contato", "/contato"],
+    ["#/sobre", "/sobre"],
     ["#/privacidade", "/privacidade"],
     ["#/favoritos", "/favoritos"],
     ["#/recentes", "/recentes"],

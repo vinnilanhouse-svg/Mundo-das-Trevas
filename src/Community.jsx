@@ -1,5 +1,4 @@
-import React, { useEffect, useRef, useState } from "react";
-import { SiteMark } from "./BrandMark.jsx";
+import React, { useEffect, useState } from "react";
 
 export const CONTACT_EMAIL = "coradi.maddaloni@gmail.com";
 const WELCOME_KEY = "arquivo-trevas-welcome-v1";
@@ -12,87 +11,34 @@ function shouldWelcome() {
   }
 }
 
-export function WelcomeNotice({ paused = false }) {
+export function WelcomeNotice() {
   const [visible, setVisible] = useState(shouldWelcome);
-  const dialog = useRef(null);
-
   useEffect(() => {
-    if (!visible || paused) return;
-    const element = dialog.current;
-    const previousFocus = document.activeElement;
-    const previousOverflow = document.body.style.overflow;
-    element.showModal();
-    element.querySelector("[data-welcome-primary]")?.focus();
-    document.body.style.overflow = "hidden";
+    if (!visible) return;
     try {
       localStorage.setItem(WELCOME_KEY, "1");
     } catch {
       // The notice still works when browser storage is unavailable.
     }
-    return () => {
-      element.close();
-      document.body.style.overflow = previousOverflow;
-      if (previousFocus?.isConnected) previousFocus.focus();
-    };
-  }, [visible, paused]);
-
-  if (!visible || paused) return null;
-  const dismiss = () => setVisible(false);
+  }, [visible]);
+  if (!visible) return null;
   return (
-    <dialog
-      className="welcome-dialog"
-      ref={dialog}
-      aria-labelledby="welcome-title"
-      aria-describedby="welcome-description"
-      onCancel={(event) => {
-        event.preventDefault();
-        dismiss();
-      }}
-      onClose={() => {
-        // Ignore a queued close event from Strict Mode's effect cleanup.
-        if (!dialog.current?.open) dismiss();
-      }}
-    >
+    <aside className="welcome-note" aria-labelledby="welcome-title">
+      <div>
+        <h2 id="welcome-title">Bem-vindo ao Arquivo das Trevas</h2>
+        <p>
+          Este acervo independente é feito de fã para fã. Encontrou um erro ou
+          quer sugerir algo? <a href="#/contato">Entre em contato</a>.
+        </p>
+      </div>
       <button
-        className="welcome-close"
+        className="icon-button"
         aria-label="Fechar aviso de boas-vindas"
-        onClick={dismiss}
+        onClick={() => setVisible(false)}
       >
-        <span aria-hidden="true">×</span>
+        ×
       </button>
-      <span className="welcome-emblem" aria-hidden="true">
-        <SiteMark />
-      </span>
-      <div className="eyebrow">DE FÃ PARA FÃ</div>
-      <h2 id="welcome-title">Bem-vindo ao Arquivo das Trevas</h2>
-      <div id="welcome-description">
-        <p>
-          Este é um acervo independente, feito de fã para fã, para pesquisar,
-          consultar e explorar os sistemas do Mundo das Trevas.
-        </p>
-        <p>
-          Encontrou algum problema, tem uma dica ou uma ideia para melhorar o
-          site? Vou adorar ouvir você! É só entrar em contato pela aba{" "}
-          <strong>Contato</strong>.
-        </p>
-        <p>
-          Sua contribuição ajuda este acervo a crescer. Boas pesquisas e boas
-          histórias!
-        </p>
-      </div>
-      <div className="welcome-actions">
-        <button
-          className="button button-primary"
-          data-welcome-primary
-          onClick={dismiss}
-        >
-          Começar a explorar
-        </button>
-        <a className="welcome-contact" href="#/contato" onClick={dismiss}>
-          Falar sobre o projeto →
-        </a>
-      </div>
-    </dialog>
+    </aside>
   );
 }
 

@@ -333,12 +333,16 @@ export function PrivacyPage({ onBack }) {
             <tbody>
               <tr>
                 <td>
-                  Ficha por sistema
+                  Fichas por sistema
+                  <br />
+                  <code>arquivo-trevas-sheets-v2-&lt;sistema&gt;</code>
+                  <br />
+                  Formato anterior
                   <br />
                   <code>arquivo-trevas-sheet-v1-&lt;sistema&gt;</code>
                 </td>
-                <td>Recuperar o preenchimento no mesmo navegador.</td>
-                <td>Até você limpar a ficha ou os dados do site.</td>
+                <td>Guardar os personagens e a seleção atual no mesmo navegador. A ficha anterior é migrada ao salvar.</td>
+                <td>Até você excluir a ficha ou limpar os dados do site.</td>
               </tr>
               <tr>
                 <td>

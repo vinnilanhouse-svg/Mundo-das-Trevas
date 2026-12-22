@@ -4,13 +4,13 @@ Acervo em português para cinco sistemas do Mundo das Trevas, em React + Vite, p
 
 | Sistema                  | Edição principal | Entradas |
 | ------------------------ | ---------------- | -------: |
-| Vampiro: A Máscara       | 5E               |      702 |
-| Changeling: O Sonhar     | 20A              |      260 |
+| Vampiro: A Máscara       | 5E               |      724 |
+| Changeling: O Sonhar     | 20A              |      352 |
 | Caçador: A Revanche      | 5E               |      186 |
-| Mago: A Ascensão         | 20A              |      715 |
+| Mago: A Ascensão         | 20A              |      724 |
 | Aparição: O Esquecimento | 20A              |      327 |
 
-Além do leitor integral de **25 documentos e 2.806 páginas**, as **2.190 entradas** por assunto incluem resumos, extratos operacionais, índices de referência e campos de ficha e explicações de cobertura. Incluem páginas literais, explicações e índices. Mago continua parcial: faltam as páginas 400–489 do livro, embora os doze arquivos enviados tenham sido recebidos.
+Além do leitor integral de **25 documentos e 2.806 páginas**, as **2.313 entradas** por assunto incluem resumos, extratos operacionais, índices de referência e campos de ficha e explicações de cobertura. Incluem páginas literais, explicações e índices. Mago continua parcial: faltam as páginas 400–489 do livro, embora os doze arquivos enviados tenham sido recebidos.
 
 ## Rodar e validar
 
@@ -31,11 +31,11 @@ npm run preview
 
 ## Navegação
 
-Na home, o cartão abre uma página do sistema. Nela, o visitante escolhe:
+Na página inicial, alterne entre grade e lista, filtre por edição e use os atalhos de cada cartão para abrir uma área. Clique na ilustração para conhecer o sistema.
 
 - **Lore:** cenário, sociedade, grupos e identidades.
 - **Mecânica:** atributos, habilidades, antecedentes, poderes e regras, agrupados por assunto.
-- **Ficha:** formulário vazio preenchível e referências aos campos da base anexada.
+- **Ficha:** personagens salvos no navegador, guia de criação e referências para os campos.
 
 Em **Mago 20A → Mecânica**, os tópicos **Esferas** e **Esferas opcionais** abrem os nomes; cada nome mostra o que os níveis 1–5 permitem fazer e leva às explicações e ao texto literal das páginas citadas. Graduações são permissões para construir Efeitos; custos e duração dependem da conjuração. As variantes opcionais substituem suas correspondentes quando adotadas pela mesa.
 
@@ -49,7 +49,7 @@ Todo Changeling é organizado como **20A**, conforme a escolha da mesa. As refer
 
 ## Busca, favoritos e histórico
 
-O cabeçalho oferece cinco resultados rápidos e “Ver todos os resultados”. A página completa tem filtros por sistema, área, categoria e edição, com 20 resultados por página. Enter no campo do cabeçalho também abre a lista completa. A busca iniciada dentro de um sistema mantém esse escopo. Perguntas comuns são reduzidas aos termos relevantes; edições incompatíveis com o sistema são ajustadas, e “Limpar filtros” mantém a palavra pesquisada.
+A busca da página inicial sugere quatro assuntos antes de digitar. Ela e a busca do cabeçalho nas páginas internas oferecem até cinco resultados rápidos e “Ver todos os resultados”. A página completa tem filtros por sistema, área, categoria e edição, com 20 resultados por página. Enter no campo de busca também abre a lista completa. A busca iniciada dentro de um sistema mantém esse escopo. Perguntas comuns são reduzidas aos termos relevantes; edições incompatíveis com o sistema são ajustadas, e “Limpar filtros” mantém a palavra pesquisada.
 
 A estrela abre **Favoritos e coleções**: salve sistemas, tópicos, poderes e páginas do leitor e organize-os em uma ou mais coleções pessoais. Favoritos antigos são preservados. A home e o rodapé dão acesso a **Vistos recentemente**, com as últimas 40 consultas e opção de limpar. Tudo fica no navegador, sem conta; as fichas mantêm seu armazenamento atual.
 
@@ -63,13 +63,13 @@ As páginas das cinco fichas mostram tabelas recolhíveis de custos de XP, segui
 
 As fichas têm duas folhas organizadas a partir dos formulários recebidos, com cabeçalho, Atributos e Habilidades em três colunas e posições próprias por sistema. V5 e H5 colocam Vitalidade e Força de Vontade entre Atributos e Habilidades; M20 separa as nove Esferas em três colunas; C20 reúne Artes, Alçadas e Temperamentos; W20 tem uma folha da Psique e outra para Sombra e complementos. No celular, as colunas se empilham na mesma ordem.
 
-Círculos e quadrados são clicáveis, com entrada numérica equivalente acessível pelo teclado. Os campos continuam manuais: não calculam criação, dano ou custos. Campos com limites acima da trilha desenhada preservam o valor completo na entrada numérica. Os IDs, limites e formato JSON `arquivo-trevas-sheet-v1` foram mantidos, inclusive chaves antigas de fichas salvas. Nenhum valor de personagem dos PDFs foi importado. O texto completo das anotações entra na impressão, mesmo quando é maior que a caixa exibida na tela.
+Círculos e quadrados são clicáveis, com entrada numérica equivalente acessível pelo teclado. Os campos continuam manuais: não calculam criação, dano ou custos. Campos com limites acima da trilha desenhada preservam o valor completo na entrada numérica. Os IDs, limites e formato de exportação JSON `arquivo-trevas-sheet-v1` foram mantidos, inclusive os campos antigos das fichas salvas. Nenhum valor de personagem dos PDFs foi importado. O texto completo das anotações entra na impressão, mesmo quando é maior que a caixa exibida na tela.
 
 `src/sheet-layout.js` define a organização; `src/SheetPages.jsx` apresenta os campos; `src/sheets.css` cuida do papel, das colunas, do celular e da impressão A4. Os modelos preservam os campos da edição selecionada; não são cópias gráficas exatas dos anexos. Os testes verificam que todo campo aparece uma única vez e que alterações futuras no catálogo não ocultem campos novos.
 
 ## Boas-vindas, contato e referências das fichas
 
-O aviso de boas-vindas aparece uma vez por navegador, com registro local em `arquivo-trevas-welcome-v1`. Pode ser fechado pelo botão, pelo X ou pela tecla Escape. A aba **Contato** está no menu lateral e no rodapé, com endereço direto `#/contato` e link de e-mail para `coradi.maddaloni@gmail.com`. O site não envia mensagens automaticamente: o link abre o aplicativo de e-mail do visitante.
+O aviso de boas-vindas aparece uma vez por navegador, com registro local em `arquivo-trevas-welcome-v1`. Ele aparece abaixo do acervo e pode ser fechado pelo X. As opções de privacidade ficam acima do rodapé, sem bloquear a navegação. A aba **Contato** está no menu lateral e no rodapé, com endereço direto `#/contato` e link de e-mail para `coradi.maddaloni@gmail.com`. O site não envia mensagens automaticamente: o link abre o aplicativo de e-mail do visitante.
 
 Os nomes e títulos visíveis das fichas levam aos tópicos ou às categorias correspondentes do próprio sistema. Exemplo: **Mago → Correspondência** abre sua explicação e seus cinco níveis; **Changeling → Artes** abre a categoria com as 19 Artes. Os campos continuam editáveis e os valores salvos são preservados ao consultar e voltar. Nomes de poderes reconhecidos nas anotações de Artes, Disciplinas, Trunfos e Arcanoi também recebem atalhos, sem alterar o texto digitado. A impressão mantém o formato de ficha, sem os ícones e atalhos adicionais.
 
@@ -134,16 +134,16 @@ Os filtros de **nível** e **tipo** se combinam com busca e categoria.
 
 ## Fichas locais
 
-Cada sistema tem uma ficha que começa em branco/zero. É um formulário manual: não valida distribuição inicial, custos de experiência, poderes, combinações de magia ou regras de dano. Permite salvar neste navegador, importar/exportar JSON do mesmo sistema/edição e imprimir/salvar em PDF pelo navegador.
+Em **Ficha → Nova ficha**, informe um nome e escolha **Criar ficha**. Também é possível preencher diretamente a primeira ficha em branco. O seletor **Personagem** acompanha o campo Nome e distingue homônimos com o número da ficha. A última seleção de cada sistema volta ao recarregar.
 
-A ficha local não é enviada ao site público e não faz parte da exportação do acervo. Exporte uma cópia para preservar seu trabalho; limpar os dados do navegador pode removê-la. Dados preenchidos por você estarão no JSON de ficha exportado.
+- **Renomear** altera o nome do personagem. **Duplicar** cria uma cópia independente.
+- **Limpar ficha** preserva o nome e zera os outros campos. **Excluir ficha** remove o personagem selecionado. As duas ações pedem confirmação.
+- **Importar ficha JSON** adiciona um personagem do mesmo sistema e edição. **Exportar ficha JSON** e **Imprimir / salvar PDF** usam somente a seleção atual.
+- O **Guia de criação de personagem** abre ao criar uma ficha e pode ser expandido a qualquer momento. Os atalhos posicionam o cursor nos campos. As referências abrem as regras em outra aba. Os passos são orientações para preenchimento manual, sem cálculo automático de custos ou pontos.
 
-Chaves de armazenamento:
+As fichas ficam no navegador e não são sincronizadas entre dispositivos. Exporte um JSON por personagem antes de limpar os dados do site. O arquivo contém os dados que você preencheu.
 
-- `arquivo-trevas-favorites-v1`: favoritos.
-- `arquivo-trevas-sheet-v1-<sistema>`: ficha local.
-
-Rascunhos antigos do acervo não são mais carregados. As chaves antigas não são apagadas. Fichas antigas recebem novos campos vazios, preservando valores existentes e chaves legadas para exportação. O antigo campo numérico de Aflição permanece recuperável no JSON; o formulário atual usa uma condição de Aflição e trilhas separadas de Perigo e Desespero.
+O armazenamento usa `arquivo-trevas-sheets-v2-<sistema>`. A ficha antiga em `arquivo-trevas-sheet-v1-<sistema>` é incorporada à lista e a chave anterior só é removida após gravação bem-sucedida. Campos novos recebem valores vazios e campos legados continuam disponíveis na exportação.
 
 ## Privacidade e audiência
 

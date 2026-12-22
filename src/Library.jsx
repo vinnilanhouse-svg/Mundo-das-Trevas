@@ -1,8 +1,8 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState } from "react";
 import sources from "./sources.json";
 import { DocumentReader, SourceText } from "./Documents.jsx";
 import { documents } from "./document-data.js";
-import { SheetPages } from "./SheetPages.jsx";
+import { CharacterSheet } from "./CharacterSheet.jsx";
 import { routeGroup, groupHref } from "./library-routes.js";
 import { RollText, searchableRules } from "./rolls.jsx";
 import { SystemLabel } from "./SystemLabel.jsx";
@@ -29,7 +29,7 @@ const categories = [
     id: "ficha",
     key: "sheet",
     name: "Ficha",
-    description: "Modelo vazio, campos separados e anotações da personagem.",
+    description: "Personagens salvos, guia de criação e fichas preenchíveis.",
   },
 ];
 const normalize = (value) =>
@@ -43,7 +43,7 @@ export function SystemLibrary({ system, route }) {
   useEffect(() => {
     const entry = referenceForRoute(system, route, documents);
     if (entry) recordVisit(entry);
-    if (route.split("/")[4] && route.split("/")[3] !== "documentos") {
+    if (route.split("/")[4] && route.split("/")[3] !== "documentos" && !route.includes("/ficha/campo/")) {
       const frame = requestAnimationFrame(() =>
         document
           .querySelector(".library-article")
@@ -191,7 +191,7 @@ export function SystemLibrary({ system, route }) {
           {category.key === "sheet" && (
             <>
               <ExperienceCosts system={system} />
-              <CharacterSheet system={system} />
+              <CharacterSheet system={system} route={route} />
             </>
           )}
           {category.key === "mechanics" && arcanoiDirectory && (
@@ -565,169 +565,5 @@ function PowerProgression({ system, article, base }) {
         </details>
       ))}
     </section>
-  );
-}
-
-function emptySheet(system) {
-  return Object.fromEntries(
-    system.sheet.groups.flatMap((g) =>
-      g.fields.map((f) => [
-        f.id,
-        g.kind === "rating" || g.kind === "number" ? 0 : "",
-      ]),
-    ),
-  );
-}
-function isValidSheetValues(system, values) {
-  if (!values || typeof values !== "object" || Array.isArray(values))
-    return false;
-  return system.sheet.groups.every((g) =>
-    g.fields.every((f) =>
-      g.kind === "rating" || g.kind === "number"
-        ? Number.isInteger(values[f.id]) &&
-          values[f.id] >= 0 &&
-          values[f.id] <= f.max
-        : typeof values[f.id] === "string" &&
-          values[f.id].length <= (g.kind === "notes" ? 20000 : 500),
-    ),
-  );
-}
-function CharacterSheet({ system }) {
-  const storageKey = `arquivo-trevas-sheet-v1-${system.id}`;
-  const [values, setValues] = useState(() => {
-    try {
-      const data = JSON.parse(localStorage.getItem(storageKey));
-      if (!data || typeof data !== "object" || Array.isArray(data))
-        return emptySheet(system);
-      // Newly documented fields start empty; existing values and legacy keys stay recoverable.
-      const merged = { ...emptySheet(system), ...data };
-      return isValidSheetValues(system, merged) ? merged : emptySheet(system);
-    } catch {
-      return emptySheet(system);
-    }
-  });
-  const [message, setMessage] = useState("");
-  const fileRef = useRef(null);
-  const pending = useRef(false);
-  useEffect(() => {
-    if (!pending.current) return;
-    try {
-      localStorage.setItem(storageKey, JSON.stringify(values));
-      setMessage(
-        "Ficha salva neste navegador. Exporte uma cópia para guardar.",
-      );
-    } catch {
-      setMessage(
-        "Não foi possível salvar no navegador. Exporte sua ficha antes de sair.",
-      );
-    }
-  }, [values, storageKey]);
-  function change(id, value) {
-    pending.current = true;
-    setValues((prev) => ({ ...prev, [id]: value }));
-  }
-  function download() {
-    const blob = new Blob(
-      [
-        JSON.stringify(
-          {
-            format: "arquivo-trevas-sheet-v1",
-            systemId: system.id,
-            edition: system.editionLabel,
-            values,
-          },
-          null,
-          2,
-        ),
-      ],
-      { type: "application/json" },
-    );
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a");
-    a.href = url;
-    a.download = `ficha-${system.id}-${system.editionLabel}.json`;
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(url), 1000);
-    setMessage(
-      "Ficha exportada. O arquivo pode conter dados pessoais que você preencheu.",
-    );
-  }
-  async function upload(e) {
-    const file = e.target.files?.[0];
-    e.target.value = "";
-    if (!file) return;
-    if (file.size > 2_000_000) {
-      setMessage("Importe um JSON de ficha de até 2 MB.");
-      return;
-    }
-    try {
-      const data = JSON.parse(await file.text());
-      if (
-        data.format !== "arquivo-trevas-sheet-v1" ||
-        data.systemId !== system.id ||
-        data.edition !== system.editionLabel ||
-        !data.values ||
-        typeof data.values !== "object" ||
-        Array.isArray(data.values) ||
-        !isValidSheetValues(system, { ...emptySheet(system), ...data.values })
-      )
-        throw Error("Formato inválido ou ficha de outro sistema/edição.");
-      if (!window.confirm("Substituir a ficha deste sistema neste navegador?"))
-        return;
-      pending.current = true;
-      setValues({ ...emptySheet(system), ...data.values });
-    } catch (err) {
-      setMessage(
-        err instanceof SyntaxError
-          ? "O arquivo não é um JSON válido."
-          : err.message,
-      );
-    }
-  }
-  function clear() {
-    if (
-      !window.confirm(
-        "Limpar todos os campos desta ficha? Exporte uma cópia antes se quiser guardar.",
-      )
-    )
-      return;
-    pending.current = true;
-    setValues(emptySheet(system));
-  }
-  return (
-    <details className="character-sheet" open>
-      <summary>
-        Ficha base preenchível — <SystemLabel system={system} />
-      </summary>
-      <p className="sheet-notice">
-        {system.sheet.notice} O salvamento fica somente neste navegador e não é
-        enviado ao GitHub ou a outros visitantes.
-      </p>
-      <div className="sheet-actions">
-        <button className="button" onClick={download}>
-          Exportar ficha JSON
-        </button>
-        <button className="button" onClick={() => fileRef.current.click()}>
-          Importar ficha JSON
-        </button>
-        <input
-          ref={fileRef}
-          type="file"
-          accept=".json,application/json"
-          onChange={upload}
-          hidden
-        />
-        <button className="button" onClick={() => window.print()}>
-          Imprimir / salvar PDF
-        </button>
-        <button className="text-button" onClick={clear}>
-          Limpar ficha
-        </button>
-      </div>
-      <p className="sheet-message" role="status">
-        {message || "Ficha vazia. Preencha manualmente os campos desejados."}
-      </p>
-      <SheetPages system={system} values={values} onChange={change} />
-    </details>
   );
 }

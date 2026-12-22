@@ -9,10 +9,6 @@
   height: 42px;
   max-width: none;
 }
-.welcome-emblem .site-mark {
-  width: 58px;
-  height: 58px;
-}
 .privacy-controller {
   display: flex;
   align-items: center;

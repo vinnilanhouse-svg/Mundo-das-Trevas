@@ -3,7 +3,9 @@ import { queryArchive } from "./archive-search.js";
 import { useSearchIndex } from "./archive-data.js";
 import { searchHref } from "./search-routes.js";
 
-export function ArchiveSearch({ systems, systemId, route }) {
+const suggestions = ["Disciplinas", "Força de Vontade", "Esferas", "Arcanoi"];
+
+export function ArchiveSearch({ systems, systemId, route, featured = false }) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
   const root = useRef(null);
@@ -19,7 +21,8 @@ export function ArchiveSearch({ systems, systemId, route }) {
     () => queryArchive(state.index, query, { systemId: system?.id, limit: 5 }),
     [state.index, query, system?.id],
   );
-  const visible = open && Boolean(query.trim());
+  const suggest = featured && !query.trim();
+  const visible = open && (suggest || Boolean(query.trim()));
 
   useEffect(() => {
     setOpen(false);
@@ -33,6 +36,7 @@ export function ArchiveSearch({ systems, systemId, route }) {
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
         event.preventDefault();
         input.current?.focus();
+        input.current?.scrollIntoView({ block: "center" });
         setOpen(true);
       }
     };
@@ -55,7 +59,10 @@ export function ArchiveSearch({ systems, systemId, route }) {
     } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
       event.preventDefault();
       setOpen(true);
-      const position = event.key === "ArrowDown" ? 0 : results.length - 1;
+      const position =
+        event.key === "ArrowDown"
+          ? 0
+          : (suggest ? suggestions : results).length - 1;
       requestAnimationFrame(() => links.current[position]?.focus());
     } else if (event.key === "Enter") {
       event.preventDefault();
@@ -65,14 +72,14 @@ export function ArchiveSearch({ systems, systemId, route }) {
       }
     }
   }
-  function resultKey(event, position) {
+  function resultKey(event, position, count = results.length) {
     if (event.key === "Escape") {
       event.preventDefault();
       close();
     }
     if (event.key === "ArrowDown") {
       event.preventDefault();
-      links.current[(position + 1) % results.length]?.focus();
+      links.current[(position + 1) % count]?.focus();
     }
     if (event.key === "ArrowUp") {
       event.preventDefault();
@@ -116,7 +123,13 @@ export function ArchiveSearch({ systems, systemId, route }) {
         autoComplete="off"
         spellCheck={false}
         maxLength={200}
-        placeholder={system ? `Buscar em ${system.name}…` : "Buscar no acervo…"}
+        placeholder={
+          system
+            ? `Buscar em ${system.name}…`
+            : featured
+              ? "Buscar regras, poderes, clãs…"
+              : "Buscar no acervo…"
+        }
         aria-label={system ? `Buscar em ${scope}` : "Buscar no acervo"}
         aria-describedby={`${id}-scope`}
         aria-controls={visible ? `${id}-results` : undefined}
@@ -139,7 +152,30 @@ export function ArchiveSearch({ systems, systemId, route }) {
       ) : (
         <kbd>Ctrl K</kbd>
       )}
-      {visible && (
+      {visible && suggest && (
+        <nav
+          className="archive-search-panel quick-suggestions"
+          aria-label="Sugestões de busca"
+          id={`${id}-results`}
+        >
+          <strong>Sugestões de busca</strong>
+          {suggestions.map((term, position) => (
+            <a
+              href={searchHref(term)}
+              key={term}
+              ref={(node) => {
+                links.current[position] = node;
+              }}
+              onKeyDown={(event) =>
+                resultKey(event, position, suggestions.length)
+              }
+            >
+              {term}
+            </a>
+          ))}
+        </nav>
+      )}
+      {visible && !suggest && (
         <div className="archive-search-panel" id={`${id}-results`}>
           <div className="archive-search-heading">
             <span>Resultados mais relevantes</span>

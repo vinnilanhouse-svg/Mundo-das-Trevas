@@ -12,9 +12,9 @@ As cinco ilustrações em `public/images/portals/` foram geradas originalmente p
 
 `src/portals.css`, carregado depois dos estilos estruturais, define a aparência compartilhada de home, áreas, índice, leitura, poderes, documentos, contato e aviso de boas-vindas. As fichas mantêm o formato dos formulários reais e têm temas próprios definidos em `src/sheet-themes.css`: bases próprias de cada sistema, complementadas pelos conceitos escolhidos abaixo. `src/changeling-stained.css`, carregado após os temas, aplica a variante Vitral do Sonhar escolhida para Changeling, com cabeçalho ilustrado sem texto incorporado, laterais de vidro colorido, roseta e campos claros editáveis. As imagens ficam em `public/images/sheets/`; os motivos SVG são próprios e o cabeçalho foi gerado para esta variante. A impressão usa papel claro em todos os sistemas. Os antigos estilos individuais de paisagem deixam de ser importados.
 
-`src/PortalAtmosphere.jsx` aplica uma camada discreta de paisagem com paralaxe limitada. A preferência de redução de movimento desliga o movimento e as transições. No celular, os portais formam uma faixa horizontal com encaixe de rolagem e a navegação usa um menu lateral. As referências e os formulários empilham conforme a largura disponível.
+`src/PortalAtmosphere.jsx` aplica uma camada discreta de paisagem com paralaxe limitada. A preferência de redução de movimento desliga o movimento e as transições. Na página inicial, a ilustração panorâmica local `noite.webp` acompanha a busca. Os portais podem ser exibidos em grade ou lista. No celular, a grade tem duas colunas e a navegação usa um menu lateral. As referências e os formulários empilham conforme a largura disponível.
 
-A navegação superior preserva busca, favoritos e contato, além de oferecer seleção de documentos por sistema. Os atalhos Lore, Mecânica e Ficha na home permitem escolher o sistema antes de abrir a área. As URLs existentes, dados do acervo, campos e chaves de armazenamento das fichas permanecem iguais.
+O cabeçalho oferece acesso a sistemas, fichas, favoritos e contato. A busca fica em destaque na página inicial e no cabeçalho das páginas internas. Os atalhos Lore, Mecânica e Ficha na home permitem escolher o sistema antes de abrir a área. As URLs existentes e os campos permanecem compatíveis. A migração das fichas está descrita no README.
 
 ## Validação
 
@@ -51,6 +51,6 @@ Validação do acabamento: 41 testes; compilação de produção; cinco sistemas
 
 ## Marca do site
 
-A identidade do Arquivo das Trevas usa uma gota de sangue vermelha no cabeçalho, no menu móvel e no aviso de boas-vindas. O componente `SiteMark`, em `src/BrandMark.jsx`, reutiliza `/images/brand/blood-drop.svg`, um vetor com fundo transparente. O favicon usa o mesmo SVG, com alternativa PNG de 64 × 64 e URLs versionadas para atualizar o cache.
+A identidade do Arquivo das Trevas usa uma gota de sangue vermelha no cabeçalho e no menu móvel. O componente `SiteMark`, em `src/BrandMark.jsx`, reutiliza `/images/brand/blood-drop.svg`, um vetor com fundo transparente. O favicon usa o mesmo SVG, com alternativa PNG de 64 × 64 e URLs versionadas para atualizar o cache.
 
 A marca fornecida para Elemental Corp. aparece na identificação do responsável na política de privacidade. O componente `BrandMark` usa `/images/brand/elemental-corp.webp`, preparado em 512 × 512 com transparência e cerca de 42 KiB. `src/brand.css` define os tamanhos das duas marcas. Ambas aparecem ao lado de texto identificador e têm alternativa vazia para evitar nomes duplicados no leitor de tela. Os símbolos próprios dos cinco sistemas continuam nos cartões e nas fichas.
