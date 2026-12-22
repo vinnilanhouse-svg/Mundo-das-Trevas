@@ -1,3 +1,4 @@
+import { backgroundPages } from "./backgrounds.js";
 import { articleHref, groupHref } from "./library-routes.js";
 
 import {
@@ -51,9 +52,12 @@ export function createArchiveIndex(systems) {
     };
     const groups = new Map();
     const articles = system.sections.map((section) => {
-      const key = `${section.category}/${section.group}`;
-      if (!groups.has(key)) groups.set(key, []);
-      groups.get(key).push(section);
+      // Preserve full-text matches and direct links without a second background index.
+      if (section.group !== backgroundPages) {
+        const key = `${section.category}/${section.group}`;
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(section);
+      }
       const power = section.power;
       const text = [
         optionKeywords(section),
@@ -129,6 +133,8 @@ function hasWord(text, token) {
 }
 
 function relevance(item, query) {
+  if (item.group === backgroundPages && /^antecedentes?$/.test(query.phrase))
+    return 0;
   const allText = `${item.titleText} ${item.contextText} ${item.bodyText}`;
   if (
     !query.terms.every((term) =>

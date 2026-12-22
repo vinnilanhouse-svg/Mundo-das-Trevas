@@ -188,7 +188,7 @@ export const sheetReferencePolicy = {
   cacador: {
     groups: {
       Identidade: S("Como preencher a base H5"),
-      Antecedentes: G("Antecedentes H5"),
+      Antecedentes: G("Antecedentes"),
       "Qualidades e Defeitos": G("Qualidades e Defeitos H5"),
       "Trunfos e Distinções": T("Trunfos, Distinções e criação"),
       "Aflição e Redenção": T("Aflição e Redenção"),
@@ -225,7 +225,7 @@ export const sheetReferencePolicy = {
   mago: {
     groups: {
       Identidade: S("Identidade"),
-      Antecedentes: G("Antecedentes · texto integral"),
+      Antecedentes: G("Antecedentes"),
       "Qualidades e Defeitos": P(
         "m20-part-11",
         3,

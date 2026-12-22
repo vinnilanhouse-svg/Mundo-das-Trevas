@@ -1,3 +1,5 @@
+import { canonicalGroup } from "./backgrounds.js";
+
 export function searchHref(
   query,
   { systemId = "", area = "", edition = "", group = "", page = 1 } = {},
@@ -25,7 +27,7 @@ export function parseSearchRoute(route, systems) {
     systemId: systems.some((system) => system.id === id) ? id : "",
     area: ["lore", "mechanics", "sheet", "system"].includes(area) ? area : "",
     edition: compatibleSearchEdition(systems, id, edition),
-    group: (params.get("categoria") || "").slice(0, 150),
+    group: canonicalGroup(id, (params.get("categoria") || "").slice(0, 150)),
     page: Number.isSafeInteger(number) && number > 0 ? number : 1,
   };
 }

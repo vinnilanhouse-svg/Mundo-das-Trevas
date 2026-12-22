@@ -59,6 +59,7 @@ export function SearchPage({ route }) {
       state.index
         .filter(
           (entry) =>
+            entry.kind === "group" &&
             (!filters.area || entry.area === filters.area) &&
             (!filters.edition || entry.editionLabel === filters.edition),
         )

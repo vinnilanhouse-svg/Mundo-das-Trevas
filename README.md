@@ -4,13 +4,13 @@ Acervo em português para cinco sistemas do Mundo das Trevas, em React + Vite, p
 
 | Sistema                  | Edição principal | Entradas |
 | ------------------------ | ---------------- | -------: |
-| Vampiro: A Máscara       | 5E               |      791 |
+| Vampiro: A Máscara       | 5E               |      792 |
 | Changeling: O Sonhar     | 20A              |      352 |
 | Caçador: A Revanche      | 5E               |      186 |
-| Mago: A Ascensão         | 20A              |      724 |
+| Mago: A Ascensão         | 20A              |      757 |
 | Aparição: O Esquecimento | 20A              |      327 |
 
-Além do leitor integral de **25 documentos e 2.806 páginas**, as **2.380 entradas** por assunto incluem resumos, extratos operacionais, índices de referência e campos de ficha e explicações de cobertura. Incluem páginas literais, explicações e índices. Mago continua parcial: faltam as páginas 400–489 do livro, embora os doze arquivos enviados tenham sido recebidos.
+Além do leitor integral de **25 documentos e 2.806 páginas**, as **2.414 entradas** por assunto incluem resumos, extratos operacionais, índices de referência e campos de ficha e explicações de cobertura. Incluem páginas literais, explicações e índices. Mago continua parcial: faltam as páginas 400–489 do livro, embora os doze arquivos enviados tenham sido recebidos.
 
 ## Rodar e validar
 
@@ -36,6 +36,8 @@ Na página inicial, alterne entre grade e lista, filtre por edição e use os at
 - **Lore:** cenário, sociedade, grupos e identidades.
 - **Mecânica:** atributos, habilidades, antecedentes, poderes e regras, agrupados por assunto.
 - **Ficha:** personagens salvos no navegador, guia de criação e referências para os campos.
+
+Em **Mecânica → Antecedentes**, os cinco sistemas têm uma lista em ordem alfabética, com busca pelo nome. O título Antecedentes na ficha abre a mesma lista. Cada opção leva à sua descrição e às referências. Mago reúne 33 opções das páginas 303–328, além das regras gerais. Os links antigos para as transcrições de cada página continuam disponíveis.
 
 Em **Mago 20A → Mecânica**, os tópicos **Esferas** e **Esferas opcionais** abrem os nomes; cada nome mostra o que os níveis 1–5 permitem fazer e leva às explicações e ao texto literal das páginas citadas. Graduações são permissões para construir Efeitos; custos e duração dependem da conjuração. As variantes opcionais substituem suas correspondentes quando adotadas pela mesa.
 
@@ -84,7 +86,7 @@ As categorias aceitam links diretos como `#/sistema/changeling/mecanica/categori
 - **Vampiro:** Módulo Básico 5E, base de ficha e Westhaven 11.0. A compilação Westhaven é identificada como material de fã; suas opções não são todas do básico.
 - **Changeling:** básico C20 completo (482 páginas), Livro das Artes, documentos 1–7 e base de ficha. O acervo reúne 18 Artes do básico e Fabulomancia como referência adicional, seis Alçadas e 95 truques. Há criação, regras, habilidades, Casas, geografia e índices de Qualidades/Defeitos com fontes do livro.
 - **Caçador:** básico H5 otimizado consultado por OCR (288 páginas). São 186 entradas: cenário, cinco Credos, sete Ímpetos, criação, nove Atributos, 27 Habilidades, Antecedentes, Qualidades/Defeitos, regras, equipamento, ameaças e organizações; 12 Trunfos e 49 Distinções têm efeitos individuais. Ficha vazia baseada no básico; Perigo e Desespero são coletivos e Aflição é condição.
-- **Mago:** doze partes recebidas em português, com 599 páginas integrais e 715 entradas. As nove Esferas e as variantes opcionais Ciência Dimensional, Dados e Utilidade Primordial têm cinco graduações cada (60 explicações). Inclui lore, criação, Habilidades, Antecedentes, conjuração, Paradoxo, Silêncio, foco e ficha vazia. Há uma lacuna real entre as páginas 399 e 490; nenhum texto foi presumido para 400–489.
+- **Mago:** doze partes recebidas em português, com 599 páginas integrais e 757 entradas. As nove Esferas e as variantes opcionais Ciência Dimensional, Dados e Utilidade Primordial têm cinco graduações cada (60 explicações). Inclui lore, criação, Habilidades, Antecedentes, conjuração, Paradoxo, Silêncio, foco e ficha vazia. Há uma lacuna real entre as páginas 399 e 490; nenhum texto foi presumido para 400–489.
 - **Aparição:** livro 20A completo (517 páginas, tradução comunitária). Inclui lore, criação, habilidades corrigidas, Antecedentes, Legiões, Sombra, 16 Arcanoi, 80 artes Comuns e 80 artes Iniciadas com efeitos individuais. A ficha digital foi conferida com o livro.
 
 Por solicitação do usuário, os 25 PDFs de conteúdo disponíveis e suas transcrições completas agora fazem parte do site. Fichas preenchidas, valores, escolhas e histórias dos personagens continuam excluídos. A estrutura dos formulários foi montada a partir dos rótulos impressos.

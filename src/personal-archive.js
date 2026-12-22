@@ -1,4 +1,4 @@
-import { articleHref, groupHref, routeGroup } from "./library-routes.js";
+import { articleHref, routeGroup } from "./library-routes.js";
 export const FAVORITES_KEY = "arquivo-trevas-favorites-v1";
 export const LIBRARY_KEY = "arquivo-trevas-library-v1";
 export const RECENT_KEY = "arquivo-trevas-recent-v1";
@@ -51,7 +51,7 @@ export function referenceForRoute(system, route, documents = []) {
       route,
       system.sections.filter((item) => item.category === area),
     );
-    if (group && route === groupHref(system.id, area, group))
+    if (group)
       return { ...commonArea, href: route, title: group, kind: "group", group };
     return null;
   }

@@ -1,4 +1,11 @@
 import React, { useEffect, useState } from "react";
+import { BackgroundDirectory } from "./BackgroundDirectory.jsx";
+import {
+  backgroundGroup,
+  backgroundPages,
+  backgroundRule,
+  listBackgrounds,
+} from "./backgrounds.js";
 import { optionKeywords } from "./archive-search.js";
 import {
   VampireTopics,
@@ -79,44 +86,46 @@ export function SystemLibrary({ system, route }) {
   const [group, setGroup] = useState("all");
   const [powerLevel, setPowerLevel] = useState("all");
   const [powerBranch, setPowerBranch] = useState("all");
-  const [topicGroup, setTopicGroup] = useState(null);
   const base = `#/sistema/${system.id}`;
   const categorySlug = route.split("/")[3];
   const sectionSlug = route.split("/")[4];
   const category = categories.find((c) => c.id === categorySlug);
-  const sections = category
+  const allSections = category
     ? system.sections.filter((s) => s.category === category.key)
     : [];
+  const sections = allSections.filter((s) => s.group !== backgroundPages);
   const groups = [...new Set(sections.map((s) => s.group))];
   const linkedGroup = routeGroup(route, sections);
-  // The previous selection can still be in state on the first render of another area.
-  const activeTopicGroup =
-    linkedGroup || (groups.includes(topicGroup) ? topicGroup : null);
   const vampireIndex =
     system.id === "vampiro" &&
-    [specialtiesGroup, traitsGroup].includes(activeTopicGroup);
-  const filtered = sections.filter(
-    (s) =>
-      ((linkedGroup || group) === "all" ||
-        s.group === (linkedGroup || group)) &&
-      (powerLevel === "all" ||
-        (s.power && String(s.power.level) === powerLevel)) &&
-      (powerBranch === "all" || s.power?.branch === powerBranch) &&
-      normalize(
-        `${s.title} ${s.body} ${s.group} ${s.edition} ${optionKeywords(s)} ${searchableRules(s.power)}`,
-      ).includes(normalize(query)),
-  );
+    [specialtiesGroup, traitsGroup].includes(linkedGroup);
+  const backgroundIndex = linkedGroup === backgroundGroup;
+  const nameFilter = normalize(query.trim());
+  const filtered = backgroundIndex
+    ? listBackgrounds(system).filter((s) =>
+        normalize(s.title).includes(nameFilter),
+      )
+    : sections.filter(
+        (s) =>
+          ((linkedGroup || group) === "all" ||
+            s.group === (linkedGroup || group)) &&
+          (powerLevel === "all" ||
+            (s.power && String(s.power.level) === powerLevel)) &&
+          (powerBranch === "all" || s.power?.branch === powerBranch) &&
+          normalize(
+            `${s.title} ${s.body} ${s.group} ${s.edition} ${optionKeywords(s)} ${searchableRules(s.power)}`,
+          ).includes(normalize(query)),
+      );
   const arcanoiDirectory =
     system.id === "aparicao"
       ? system.sections.find((s) => s.id === "mechanics-arcanoi-arcanoi")
       : null;
-  const article = sections.find((s) => s.id === sectionSlug);
+  const article = allSections.find((s) => s.id === sectionSlug);
   useEffect(() => {
     setQuery("");
     setGroup("all");
     setPowerLevel("all");
     setPowerBranch("all");
-    setTopicGroup(null);
   }, [categorySlug, system.id]);
   useEffect(() => {
     if (linkedGroup) {
@@ -124,9 +133,14 @@ export function SystemLibrary({ system, route }) {
       setGroup(linkedGroup);
       setPowerLevel("all");
       setPowerBranch("all");
-      setTopicGroup(linkedGroup);
     }
-  }, [linkedGroup]);
+  }, [linkedGroup, system.id]);
+  useEffect(() => {
+    if (!sectionSlug && group === backgroundGroup) {
+      setQuery("");
+      setGroup("all");
+    }
+  }, [sectionSlug, group]);
   function leaveLinkedGroup() {
     if (sectionSlug === "categoria") location.hash = `${base}/${category.id}`;
   }
@@ -245,9 +259,12 @@ export function SystemLibrary({ system, route }) {
                       aria-label="Categoria"
                       value={group}
                       onChange={(e) => {
+                        if (e.target.value === backgroundGroup) {
+                          openGroup(backgroundGroup);
+                          return;
+                        }
                         leaveLinkedGroup();
                         setGroup(e.target.value);
-                        setTopicGroup(null);
                       }}
                     >
                       <option value="all">Todas as categorias</option>
@@ -257,45 +274,47 @@ export function SystemLibrary({ system, route }) {
                     </select>
                   </label>
                 </div>
-                {!vampireIndex && sections.some((s) => s.power) && (
-                  <div className="power-filters">
-                    <label>
-                      Nível
-                      <select
-                        aria-label="Filtrar poderes por nível"
-                        value={powerLevel}
-                        onChange={(e) => setPowerLevel(e.target.value)}
-                      >
-                        <option value="all">Todos os níveis e tópicos</option>
-                        {[1, 2, 3, 4, 5].map((level) => (
-                          <option key={level} value={String(level)}>
-                            Nível {level}
-                          </option>
-                        ))}
-                        <option value="null">Sem nível numérico</option>
-                      </select>
-                    </label>
-                    <label>
-                      Tipo de poder
-                      <select
-                        aria-label="Filtrar por tipo de poder"
-                        value={powerBranch}
-                        onChange={(e) => setPowerBranch(e.target.value)}
-                      >
-                        <option value="all">Todos os tipos</option>
-                        {[
-                          ...new Set(
-                            sections
-                              .filter((s) => s.power)
-                              .map((s) => s.power.branch),
-                          ),
-                        ].map((branch) => (
-                          <option key={branch}>{branch}</option>
-                        ))}
-                      </select>
-                    </label>
-                  </div>
-                )}
+                {!vampireIndex &&
+                  !backgroundIndex &&
+                  sections.some((s) => s.power) && (
+                    <div className="power-filters">
+                      <label>
+                        Nível
+                        <select
+                          aria-label="Filtrar poderes por nível"
+                          value={powerLevel}
+                          onChange={(e) => setPowerLevel(e.target.value)}
+                        >
+                          <option value="all">Todos os níveis e tópicos</option>
+                          {[1, 2, 3, 4, 5].map((level) => (
+                            <option key={level} value={String(level)}>
+                              Nível {level}
+                            </option>
+                          ))}
+                          <option value="null">Sem nível numérico</option>
+                        </select>
+                      </label>
+                      <label>
+                        Tipo de poder
+                        <select
+                          aria-label="Filtrar por tipo de poder"
+                          value={powerBranch}
+                          onChange={(e) => setPowerBranch(e.target.value)}
+                        >
+                          <option value="all">Todos os tipos</option>
+                          {[
+                            ...new Set(
+                              sections
+                                .filter((s) => s.power)
+                                .map((s) => s.power.branch),
+                            ),
+                          ].map((branch) => (
+                            <option key={branch}>{branch}</option>
+                          ))}
+                        </select>
+                      </label>
+                    </div>
+                  )}
                 <div className="results-label" role="status">
                   {filtered.length} entradas encontradas nesta área
                 </div>
@@ -334,6 +353,16 @@ export function SystemLibrary({ system, route }) {
                 </>
               ) : article ? (
                 <>
+                  {(article.group === backgroundGroup ||
+                    article.group === backgroundPages ||
+                    article === backgroundRule(system)) && (
+                    <a
+                      className="text-button"
+                      href={groupHref(system.id, "mechanics", backgroundGroup)}
+                    >
+                      ← Lista de antecedentes
+                    </a>
+                  )}
                   <div className="eyebrow">{article.group}</div>
                   <h2>{article.title}</h2>
                   {reference && <FavoriteControl entry={reference} />}
@@ -370,22 +399,29 @@ export function SystemLibrary({ system, route }) {
                     </span>
                   </div>
                 </>
-              ) : activeTopicGroup ? (
+              ) : linkedGroup ? (
                 <>
                   <button
                     className="text-button"
                     onClick={() => {
                       leaveLinkedGroup();
-                      setTopicGroup(null);
                       setGroup("all");
+                      setQuery("");
                     }}
                   >
                     ← Todas as categorias
                   </button>
-                  <h2>{activeTopicGroup}</h2>
-                  {vampireIndex ? (
+                  <h2>{linkedGroup}</h2>
+                  {backgroundIndex ? (
+                    <BackgroundDirectory
+                      system={system}
+                      items={filtered}
+                      query={query}
+                      onQuery={setQuery}
+                    />
+                  ) : vampireIndex ? (
                     <VampireIndex
-                      group={activeTopicGroup}
+                      group={linkedGroup}
                       sections={sections}
                       query={query}
                       onQuery={setQuery}
@@ -396,21 +432,25 @@ export function SystemLibrary({ system, route }) {
                   {vampireIndex && !filtered.length && (
                     <p role="status">Nenhuma opção encontrada.</p>
                   )}
-                  <div className="topic-summary">
-                    {filtered
-                      .filter((section) => section.group === activeTopicGroup)
-                      .map((section) => (
-                        <a
-                          href={`${base}/${category.id}/${section.id}`}
-                          key={section.id}
-                        >
-                          <strong>
-                            {vampireIndex ? shortTopic(section) : section.title}
-                          </strong>
-                          <span>{topicLabel(section)} →</span>
-                        </a>
-                      ))}
-                  </div>
+                  {!backgroundIndex && (
+                    <div className="topic-summary">
+                      {filtered
+                        .filter((section) => section.group === linkedGroup)
+                        .map((section) => (
+                          <a
+                            href={`${base}/${category.id}/${section.id}`}
+                            key={section.id}
+                          >
+                            <strong>
+                              {vampireIndex
+                                ? shortTopic(section)
+                                : section.title}
+                            </strong>
+                            <span>{topicLabel(section)} →</span>
+                          </a>
+                        ))}
+                    </div>
+                  )}
                 </>
               ) : (
                 <>
