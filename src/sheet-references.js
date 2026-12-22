@@ -105,6 +105,8 @@ export function createSheetReferences(system) {
     if (!group || !policy) return null;
     if (Object.hasOwn(policy.fields, definition.id))
       return resolve(policy.fields[definition.id]);
+    if (group.title === "Especializações")
+      return resolve(topicTarget(definition.label, "mechanics", group.title));
     if (group.title === "Esferas" || group.title === "Alçadas")
       return resolve(topicTarget(definition.label, "mechanics", group.title));
     if (group.title.startsWith("Atributos "))
@@ -136,6 +138,10 @@ export function createSheetReferences(system) {
     const groups = [
       ...new Set(fields.map((f) => fieldGroups.get(f.id)?.title)),
     ];
+    if (system.id === "vampiro" && groups.includes("Especializações"))
+      return skillGroup(groups[0]);
+    if (system.id === "vampiro" && groups.includes("Disciplinas individuais"))
+      return resolve(groupTarget("Disciplinas"));
     if (groups.length !== 1) return null;
     const original = groups[0];
     if (original?.startsWith("Atributos ")) return attributeGroup(original);

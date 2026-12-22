@@ -4,13 +4,13 @@ Acervo em português para cinco sistemas do Mundo das Trevas, em React + Vite, p
 
 | Sistema                  | Edição principal | Entradas |
 | ------------------------ | ---------------- | -------: |
-| Vampiro: A Máscara       | 5E               |      724 |
+| Vampiro: A Máscara       | 5E               |      791 |
 | Changeling: O Sonhar     | 20A              |      352 |
 | Caçador: A Revanche      | 5E               |      186 |
 | Mago: A Ascensão         | 20A              |      724 |
 | Aparição: O Esquecimento | 20A              |      327 |
 
-Além do leitor integral de **25 documentos e 2.806 páginas**, as **2.313 entradas** por assunto incluem resumos, extratos operacionais, índices de referência e campos de ficha e explicações de cobertura. Incluem páginas literais, explicações e índices. Mago continua parcial: faltam as páginas 400–489 do livro, embora os doze arquivos enviados tenham sido recebidos.
+Além do leitor integral de **25 documentos e 2.806 páginas**, as **2.380 entradas** por assunto incluem resumos, extratos operacionais, índices de referência e campos de ficha e explicações de cobertura. Incluem páginas literais, explicações e índices. Mago continua parcial: faltam as páginas 400–489 do livro, embora os doze arquivos enviados tenham sido recebidos.
 
 ## Rodar e validar
 
@@ -63,7 +63,11 @@ As páginas das cinco fichas mostram tabelas recolhíveis de custos de XP, segui
 
 As fichas têm duas folhas organizadas a partir dos formulários recebidos, com cabeçalho, Atributos e Habilidades em três colunas e posições próprias por sistema. V5 e H5 colocam Vitalidade e Força de Vontade entre Atributos e Habilidades; M20 separa as nove Esferas em três colunas; C20 reúne Artes, Alçadas e Temperamentos; W20 tem uma folha da Psique e outra para Sombra e complementos. No celular, as colunas se empilham na mesma ordem.
 
-Círculos e quadrados são clicáveis, com entrada numérica equivalente acessível pelo teclado. Os campos continuam manuais: não calculam criação, dano ou custos. Campos com limites acima da trilha desenhada preservam o valor completo na entrada numérica. Os IDs, limites e formato de exportação JSON `arquivo-trevas-sheet-v1` foram mantidos, inclusive os campos antigos das fichas salvas. Nenhum valor de personagem dos PDFs foi importado. O texto completo das anotações entra na impressão, mesmo quando é maior que a caixa exibida na tela.
+Em **Vampiro 5E → Opções de personagem**, consulte as regras do básico e os exemplos de *Westhaven by Night 11.0* (material de fã). Busque especializações por Habilidade ou pelo nome do exemplo (páginas 37–38). As páginas 46–92 dão origem ao índice de Vantagens e desvantagens. Cada opção leva à página correspondente, inclusive quando o custo varia ou depende de condições.
+
+A ficha V5 tem 184 campos. Anote especializações separadas por vírgula, seis Disciplinas com cinco espaços para poderes cada, Ressonância, Princípios, Perdição do Clã, efeitos da Potência de Sangue, experiência gasta e biografia. As 11 linhas de traços permitem texto livre e sugestões. Indique o tipo e os pontos para somar Vantagens e Defeitos separadamente. Os pontos sem tipo aparecem à parte. As anotações antigas permanecem disponíveis, fora das somas.
+
+Círculos e quadrados são clicáveis, com entrada numérica equivalente acessível pelo teclado. O jogador define os valores de criação, dano e custos. Campos com limites acima da trilha desenhada preservam o valor completo na entrada numérica. Os IDs, limites e formato de exportação JSON `arquivo-trevas-sheet-v1` foram mantidos, inclusive os campos antigos das fichas salvas. Nenhum valor de personagem dos PDFs foi importado. O texto completo das anotações entra na impressão, mesmo quando é maior que a caixa exibida na tela.
 
 `src/sheet-layout.js` define a organização; `src/SheetPages.jsx` apresenta os campos; `src/sheets.css` cuida do papel, das colunas, do celular e da impressão A4. Os modelos preservam os campos da edição selecionada; não são cópias gráficas exatas dos anexos. Os testes verificam que todo campo aparece uma única vez e que alterações futuras no catálogo não ocultem campos novos.
 
@@ -73,7 +77,7 @@ O aviso de boas-vindas aparece uma vez por navegador, com registro local em `arq
 
 Os nomes e títulos visíveis das fichas levam aos tópicos ou às categorias correspondentes do próprio sistema. Exemplo: **Mago → Correspondência** abre sua explicação e seus cinco níveis; **Changeling → Artes** abre a categoria com as 19 Artes. Os campos continuam editáveis e os valores salvos são preservados ao consultar e voltar. Nomes de poderes reconhecidos nas anotações de Artes, Disciplinas, Trunfos e Arcanoi também recebem atalhos, sem alterar o texto digitado. A impressão mantém o formato de ficha, sem os ícones e atalhos adicionais.
 
-As categorias aceitam links diretos como `#/sistema/changeling/mecanica/categoria/Artes`. `src/sheet-reference-policy.js` define os destinos revisados por sistema e campo; `src/sheet-references.js` resolve os nomes dentro do grupo correto, sem aliases globais ou redirecionamento genérico para Identidade/Criação. Quando necessário, a conexão abre a página exata de um PDF já disponível. Campos sem destino específico validado ficam sem link. `src/library-routes.js` monta os endereços e valida a categoria. A [revisão das conexões](docs/REVISAO-CONEXOES-FICHAS.md) lista os 354 campos e seus destinos.
+As categorias aceitam links diretos como `#/sistema/changeling/mecanica/categoria/Artes`. `src/sheet-reference-policy.js` define os destinos revisados por sistema e campo; `src/sheet-references.js` resolve os nomes dentro do grupo correto, sem aliases globais ou redirecionamento genérico para Identidade/Criação. Quando necessário, a conexão abre a página exata de um PDF já disponível. Campos sem destino específico validado ficam sem link. `src/library-routes.js` monta os endereços e valida a categoria. A [revisão inicial das conexões](docs/REVISAO-CONEXOES-FICHAS.md) lista os 354 campos originais. Com a ampliação de V5, os testes cobrem 473 campos nos cinco sistemas.
 
 ## Documentos e cobertura
 

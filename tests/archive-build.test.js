@@ -54,7 +54,14 @@ test("build separa sistemas sem perder conteúdo; catálogo leve e rotas continu
     assert.equal(actualRoutes.pathFor("#/busca?q=Nome%20privado"), null);
     assert.equal(actualRoutes.pathFor("#/favoritos"), "/favoritos");
     assert.equal(actualRoutes.pathFor("#/recentes"), "/recentes");
+    const archive = join(root, "public/data/archive");
+    const previous = join(archive, "vampiro.0123456789ab.json");
+    const marker = join(archive, "marker");
+    await writeFile(previous, "{}");
+    await writeFile(marker, "ok");
     const again = await buildArchive(root);
+    assert.equal(await readFile(marker, "utf8"), "ok");
+    await assert.rejects(readFile(previous), { code: "ENOENT" });
     assert.deepEqual(
       again.catalog,
       catalog,

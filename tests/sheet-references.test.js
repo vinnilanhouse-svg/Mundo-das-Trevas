@@ -59,7 +59,7 @@ function valid(s, ref) {
       ref.href,
     );
 }
-test("todos os 354 campos foram revisados; somente campos sem explicação correspondente ficam sem link", () => {
+test("todos os 473 campos foram revisados; somente campos sem explicação correspondente ficam sem link", () => {
   const absent = {
     changeling: ["anotacoes-equipamento"],
     aparicao: [
@@ -94,7 +94,7 @@ test("todos os 354 campos foram revisados; somente campos sem explicação corre
           }
       }
   }
-  assert.equal(count, 354);
+  assert.equal(count, 473);
 });
 test("todas as nove Esferas e seis Alçadas levam ao próprio poder, incluindo Vida e Natureza", () => {
   for (const [sid, name] of [

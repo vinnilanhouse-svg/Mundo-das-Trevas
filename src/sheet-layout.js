@@ -67,7 +67,18 @@ export function getSheetLayout(system) {
             "Habilidades físicas",
             "Habilidades sociais",
             "Habilidades mentais",
-          ].map((g, i) => group(g, ["Físicas", "Sociais", "Mentais"][i]))
+          ].map((g, i) => {
+            const name = ["Físicas", "Sociais", "Mentais"][i];
+            if (system.id !== "vampiro") return group(g, name);
+            const ids = system.sheet.groups.find(
+              (entry) => entry.title === g,
+            ).fields;
+            return block(
+              name,
+              ids.flatMap(({ id }) => [id, "especializacao-" + id]),
+              { variant: "skills" },
+            );
+          })
         : ["Talentos", "Perícias", "Conhecimentos"].map((g) => {
             const ids = system.sheet.groups.find((x) => x.title === g).fields;
             return block(
@@ -87,6 +98,30 @@ export function getSheetLayout(system) {
   const page = (title, sections) => pages.push({ title, sections });
 
   if (system.id === "vampiro") {
+    const [damage, stains] = each("Dano e condições").map((notes) => ({
+      ...notes,
+      compact: true,
+    }));
+    const discipline = (n) =>
+      block(
+        `Disciplina ${n}`,
+        [
+          `disciplina-${n}-nome`,
+          `disciplina-${n}-nivel`,
+          ...Array.from(
+            { length: 5 },
+            (_, i) => `disciplina-${n}-poder-${i + 1}`,
+          ),
+        ],
+        { variant: "discipline" },
+      );
+    const traits = block(
+      "",
+      Array.from({ length: 11 }, (_, i) =>
+        ["tipo", "nome", "pontos"].map((key) => `traco-${i + 1}-${key}`),
+      ).flat(),
+      { variant: "traits" },
+    );
     page("Personagem", [
       identity([
         [id("nome"), id("cronica"), id("senhor")],
@@ -96,21 +131,55 @@ export function getSheetLayout(system) {
       attributes(),
       band("Vitalidade e Força de Vontade", each("Trilhas")),
       skills(),
-      band("Disciplinas", each("Disciplinas")),
-      band("Sangue e condição", [
-        group("Sangue", "Fome"),
-        block("Humanidade", ["condicao-humanidade"]),
-        group("Dano e condições"),
+      section(
+        "Disciplinas",
+        each("Disciplinas").map((notes, i) => [
+          discipline(i + 1),
+          discipline(i + 4),
+          { ...notes, compact: true },
+        ]),
+      ),
+      section("Sangue e condição", [
+        [group("Ressonância", "Ressonância"), damage],
+        [group("Sangue", "Fome")],
+        [block("Humanidade", ["condicao-humanidade"]), stains],
       ]),
     ]);
     page("Vantagens e história", [
-      band("Convicções e vínculos", each("Convicções e vínculos")),
-      section("Vantagens e trajetória", [
-        [group("Antecedentes"), group("Qualidades e Defeitos")],
+      section("Convicções e vínculos", [
+        [block("Princípios da Crônica", ["principios-da-cronica"])],
+        [
+          block(
+            "Pilares e Convicções",
+            [
+              "conviccoes-e-vinculos-pilares",
+              "conviccoes-e-vinculos-conviccoes",
+            ],
+            { compact: true },
+          ),
+        ],
+        [block("Perdição do Clã", ["perdicao-do-cla"])],
+      ]),
+      band("Vantagens e desvantagens", [traits]),
+      section("Sangue e trajetória", [
         [
           block("Potência de Sangue", ["condicao-potencia-de-sangue"]),
+          group("Efeitos da Potência de Sangue"),
           xp(),
-          ...each("Anotações"),
+          group("Antecedentes", "Antecedentes", { compact: true }),
+          group("Qualidades e Defeitos", "Qualidades e Defeitos", {
+            compact: true,
+          }),
+        ],
+        [
+          group("Biografia"),
+          group("Descrição", "Descrição", { compact: true }),
+          block(
+            "Coterie e relacionamentos",
+            ["conviccoes-e-vinculos-coterie-e-relacionamentos"],
+            { compact: true },
+          ),
+          group("Anotações", "Equipamento e história", { compact: true }),
         ],
       ]),
     ]);

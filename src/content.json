@@ -341,12 +341,12 @@
         "id": "mechanics-regras-basicas-especializacoes",
         "title": "Especializações",
         "intro": "Regras básicas",
-        "body": "Uma especialização descreve um recorte específico de uma Habilidade e acrescenta um dado quando esse recorte realmente se aplica. Ela não substitui a habilidade nem deve ser acionada em toda rolagem de maneira automática. Registre o nome da habilidade e o tema da especialização separadamente.",
+        "body": "Uma especialização delimita uma aplicação da Habilidade. Se o Narrador considerar o recorte relevante, some um dado à parada. Aplique no máximo uma especialização por rolagem, mesmo quando várias servirem. Em geral, o número de especializações de uma Habilidade é limitado pelo seu nível.\n\nAo adquirir Ciência, Erudição, Ofícios ou Performance, escolha uma especialização nessa Habilidade. Na criação, escolha também uma especialização livre e confira a concedida pelo tipo de predador, quando houver. Cada especialização adicional custa 3 XP.\n\nPor exemplo, Medicina com Cirurgia pode ajudar a operar uma vítima, mas não concede um dado para todo diagnóstico. A lista de cada Habilidade é aberta a novas propostas da mesa.",
         "edition": "5ª edição",
         "source": "Vampiro 5E — Módulo Básico (Galápagos) · PDF p. 121; 161",
         "sourceId": "v5",
         "category": "mechanics",
-        "group": "Regras básicas",
+        "group": "Especializações",
         "status": "Resumo documental",
         "pages": "121; 161"
       },
@@ -406,12 +406,12 @@
         "id": "mechanics-regras-basicas-vantagens-e-defeitos",
         "title": "Vantagens e Defeitos",
         "intro": "Regras básicas",
-        "body": "A criação básica distribui sete pontos entre Vantagens e acrescenta pelo menos dois pontos em Defeitos, além de ajustes específicos de outras escolhas. Qualidades e Antecedentes são tipos diferentes de vantagem: uma característica pessoal não funciona como uma rede de contatos, e cada entrada pode possuir condições próprias.",
+        "body": "Vantagens incluem Qualidades pessoais e Antecedentes, como recursos, contatos e refúgio. Desvantagens são chamadas de Defeitos. Descreva o que cada traço representa na crônica, quem está envolvido e em quais situações ele se aplica.\n\nNa criação básica, distribua 7 pontos entre Qualidades e Antecedentes e escolha pelo menos 2 pontos de Defeitos. Conte os dois lados separadamente. Confira também as condições de clã, predador e outras escolhas da mesa.\n\nCada categoria deste índice remete às páginas da compilação de fã Westhaven. Confira a procedência e os pré-requisitos antes de usar variantes. Opções sem pontuação podem ter contrapartidas próprias.",
         "edition": "5ª edição",
         "source": "Vampiro 5E — Módulo Básico (Galápagos) · PDF p. 181–196",
         "sourceId": "v5",
         "category": "mechanics",
-        "group": "Regras básicas",
+        "group": "Vantagens e desvantagens",
         "status": "Resumo documental",
         "pages": "181–196"
       },
@@ -1458,7 +1458,7 @@
         "id": "sheet-estrutura-da-ficha-trilhas-e-recursos",
         "title": "Trilhas e recursos",
         "intro": "Estrutura da ficha",
-        "body": "Vitalidade, Força de Vontade, Fome e Humanidade são trilhas diferentes. Separe máximo, dano e condição atual.",
+        "body": "Acompanhe Vitalidade, Força de Vontade, Ressonância, Fome e Humanidade separadamente. Na segunda folha, anote a Potência de Sangue, o Surto, a quantidade recuperada, o bônus de poder, a rerrolagem, a penalidade de alimentação e a gravidade da Perdição conforme a tabela da edição da mesa.",
         "edition": "5ª edição",
         "source": "Base de ficha de Vampiro 5E · PDF p. 1–2",
         "sourceId": "v5-sheet",
@@ -1484,7 +1484,7 @@
         "id": "sheet-estrutura-da-ficha-conviccoes-e-relacionamentos",
         "title": "Convicções e relacionamentos",
         "intro": "Estrutura da ficha",
-        "body": "Mantenha Convicções, Pilares e relacionamentos com coterie e mortais separados. Uma pessoa pode participar de mais de uma relação sem virar um recurso genérico.",
+        "body": "Mantenha Convicções, Pilares e relacionamentos com coterie e mortais separados. Uma pessoa pode participar de mais de uma relação sem virar um recurso genérico. Anote também os Princípios da Crônica e a Perdição do Clã. Os primeiros valem para a mesa, enquanto as Convicções são pessoais.",
         "edition": "5ª edição",
         "source": "Base de ficha de Vampiro 5E · PDF p. 1–2",
         "sourceId": "v5-sheet",
@@ -1497,7 +1497,7 @@
         "id": "sheet-estrutura-da-ficha-vantagens-e-notas",
         "title": "Vantagens e notas",
         "intro": "Estrutura da ficha",
-        "body": "Reserve espaços próprios para Antecedentes, Qualidades, Defeitos, equipamentos, refúgio e experiência. Os exemplos preenchidos dos anexos não fazem parte deste modelo.",
+        "body": "Registre cada Antecedente, Qualidade ou Defeito com seu nome e seus pontos. Use as notas para anotar condições, pessoas envolvidas e fontes. A segunda folha também separa dados de sangue, experiência total e gasta, idades, datas, aparência, traços distintivos, história e notas.",
         "edition": "5ª edição",
         "source": "Base de ficha de Vampiro 5E · PDF p. 1–2",
         "sourceId": "v5-sheet",
@@ -20652,6 +20652,3190 @@
         "group": "Linhagens e condições",
         "status": "Resumo documental",
         "pages": "32"
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-armas-brancas",
+        "title": "Especializações de Armas Brancas",
+        "intro": "Especializações",
+        "body": "Exemplos para Armas Brancas segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-armas-brancas",
+        "specialties": [
+          "Machados",
+          "correntes",
+          "clavas",
+          "esgrima",
+          "golpes de desarme",
+          "garrotes",
+          "armas improvisadas",
+          "facas",
+          "estacas",
+          "espadas"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-armas-de-fogo",
+        "title": "Especializações de Armas de Fogo",
+        "intro": "Especializações",
+        "body": "Exemplos para Armas de Fogo segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-armas-de-fogo",
+        "specialties": [
+          "Besta",
+          "negociação de armas",
+          "criação de armas",
+          "saque rápido",
+          "sniper",
+          "truques com tiro"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-atletismo",
+        "title": "Especializações de Atletismo",
+        "intro": "Especializações",
+        "body": "Exemplos para Atletismo segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-atletismo",
+        "specialties": [
+          "Acrobacias",
+          "arco e flecha",
+          "escalada",
+          "resistência",
+          "salto",
+          "parkour",
+          "nado",
+          "lançamento"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-briga",
+        "title": "Especializações de Briga",
+        "intro": "Especializações",
+        "body": "Exemplos para Briga segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-briga",
+        "specialties": [
+          "Animais",
+          "mortais armados",
+          "mortais desarmados",
+          "brigas de bar",
+          "agarrar",
+          "vampiros",
+          "transformado com proteanismo"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-conducao",
+        "title": "Especializações de Condução",
+        "intro": "Especializações",
+        "body": "Exemplos para Condução segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-conducao",
+        "specialties": [
+          "Fugas",
+          "motocicletas",
+          "caminhões",
+          "rachas",
+          "acrobacias",
+          "modelos vintage"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-furtividade",
+        "title": "Especializações de Furtividade",
+        "intro": "Especializações",
+        "body": "Exemplos para Furtividade segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-furtividade",
+        "specialties": [
+          "Emboscadas",
+          "multidão",
+          "disfarces",
+          "esconder-se",
+          "seguir",
+          "movimento silencioso",
+          "urbano",
+          "regiões selvagens"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-ladroagem",
+        "title": "Especializações de Ladroagem",
+        "intro": "Especializações",
+        "body": "Exemplos para Ladroagem segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-ladroagem",
+        "specialties": [
+          "Alarmes",
+          "falsificação",
+          "roubo de carros",
+          "invasão domiciliar",
+          "arrombamento",
+          "bater carteira",
+          "abrir cofres",
+          "análise de segurança"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-oficios",
+        "title": "Especializações de Ofícios",
+        "intro": "Especializações",
+        "body": "Exemplos para Ofícios segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-oficios",
+        "specialties": [
+          "Carpintaria",
+          "entalhe",
+          "design",
+          "pintura",
+          "escultura",
+          "costura",
+          "fabricação de armas"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-sobrevivencia",
+        "title": "Especializações de Sobrevivência",
+        "intro": "Especializações",
+        "body": "Exemplos para Sobrevivência segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-fisicas-sobrevivencia",
+        "specialties": [
+          "Deserto",
+          "caça",
+          "floresta",
+          "seguir trilhas",
+          "armadilhas",
+          "abrigos",
+          "exploração urbana"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-empatia-com-animais",
+        "title": "Especializações de Empatia com Animais",
+        "intro": "Especializações",
+        "body": "Exemplos para Empatia com Animais segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-empatia-com-animais",
+        "specialties": [
+          "Animal específico",
+          "treino de ataque",
+          "treino de acrobacias",
+          "pacificação"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-etiqueta",
+        "title": "Especializações de Etiqueta",
+        "intro": "Especializações",
+        "body": "Exemplos para Etiqueta segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-etiqueta",
+        "specialties": [
+          "Anarch",
+          "camarilla",
+          "celebridades",
+          "corporativo",
+          "elísio",
+          "sociedade secreta"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-intimidacao",
+        "title": "Especializações de Intimidação",
+        "intro": "Especializações",
+        "body": "Exemplos para Intimidação segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-intimidacao",
+        "specialties": [
+          "Extorsão",
+          "insulto",
+          "interrogatório",
+          "coerção física",
+          "encarar",
+          "ameaça velada"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-lideranca",
+        "title": "Especializações de Liderança",
+        "intro": "Especializações",
+        "body": "Exemplos para Liderança segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-lideranca",
+        "specialties": [
+          "Comando",
+          "inspiração",
+          "oratória",
+          "praxis",
+          "dinâmica de grupo"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-manha",
+        "title": "Especializações de Manha",
+        "intro": "Especializações",
+        "body": "Exemplos para Manha segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-manha",
+        "specialties": [
+          "Negociação de armas",
+          "mercado ilegal",
+          "suborno",
+          "drogas",
+          "itens roubados",
+          "gangues",
+          "esgotos",
+          "prostituição",
+          "sobrevivência urbana"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-performance",
+        "title": "Especializações de Performance",
+        "intro": "Especializações",
+        "body": "Exemplos para Performance segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-performance",
+        "specialties": [
+          "Comédia",
+          "dança",
+          "drama",
+          "instrumento musical específico",
+          "poesia",
+          "canto"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-persuasao",
+        "title": "Especializações de Persuasão",
+        "intro": "Especializações",
+        "body": "Exemplos para Persuasão segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-persuasao",
+        "specialties": [
+          "Barganha",
+          "falar rápido",
+          "interrogatório",
+          "argumentos legais",
+          "negociação",
+          "retórica"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-sagacidade",
+        "title": "Especializações de Sagacidade",
+        "intro": "Especializações",
+        "body": "Exemplos para Sagacidade segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-sagacidade",
+        "specialties": [
+          "Ambições",
+          "desejos",
+          "detectar mentiras",
+          "emoções",
+          "interrogatório",
+          "motivação",
+          "fobia",
+          "vício"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-subterfugio",
+        "title": "Especializações de Subterfúgio",
+        "intro": "Especializações",
+        "body": "Exemplos para Subterfúgio segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-sociais-subterfugio",
+        "specialties": [
+          "Blefe",
+          "fingir ser mortal",
+          "mentiras impecáveis",
+          "inocência",
+          "golpe",
+          "sedução"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-ciencia",
+        "title": "Especializações de Ciência",
+        "intro": "Especializações",
+        "body": "Exemplos para Ciência segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 37",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "37",
+        "skillId": "habilidades-mentais-ciencia",
+        "specialties": [
+          "Astronomia",
+          "biologia",
+          "química",
+          "demolição",
+          "engenharia",
+          "genética",
+          "geologia",
+          "matemática",
+          "física"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-erudicao",
+        "title": "Especializações de Erudição",
+        "intro": "Especializações",
+        "body": "Exemplos para Erudição segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-erudicao",
+        "specialties": [
+          "Arquitetura",
+          "literatura",
+          "história da arte",
+          "história (campo ou período específico)",
+          "jornalismo",
+          "filosofia",
+          "pesquisa",
+          "psicologia",
+          "ensino",
+          "teologia"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-financas",
+        "title": "Especializações de Finanças",
+        "intro": "Especializações",
+        "body": "Exemplos para Finanças segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-financas",
+        "specialties": [
+          "Avaliação",
+          "banco",
+          "mercado negro",
+          "finanças corporativas",
+          "manipulação de moedas",
+          "obras de arte",
+          "lavagem de dinheiro"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-investigacao",
+        "title": "Especializações de Investigação",
+        "intro": "Especializações",
+        "body": "Exemplos para Investigação segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-investigacao",
+        "specialties": [
+          "Criminologia",
+          "dedução",
+          "forense",
+          "pessoas desaparecidas",
+          "assassinatos",
+          "mistérios paranormais"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-medicina",
+        "title": "Especializações de Medicina",
+        "intro": "Especializações",
+        "body": "Exemplos para Medicina segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-medicina",
+        "specialties": [
+          "Primeiros-socorros",
+          "hematologia",
+          "farmácia",
+          "cirurgia",
+          "veterinária"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-ocultismo",
+        "title": "Especializações de Ocultismo",
+        "intro": "Especializações",
+        "body": "Exemplos para Ocultismo segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-ocultismo",
+        "specialties": [
+          "Alquimia",
+          "feitiçaria de sangue",
+          "criatura sobrenatural específica",
+          "necromancia",
+          "parapsicologia",
+          "nodismo"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-percepcao",
+        "title": "Especializações de Percepção",
+        "intro": "Especializações",
+        "body": "Exemplos para Percepção segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-percepcao",
+        "specialties": [
+          "Emboscada",
+          "camuflagem",
+          "objetos ocultos",
+          "escuta",
+          "instintos",
+          "cheiros",
+          "visão",
+          "armadilhas"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-politica",
+        "title": "Especializações de Política",
+        "intro": "Especializações",
+        "body": "Exemplos para Política segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-politica",
+        "specialties": [
+          "Anarch",
+          "camarilla",
+          "clã específico",
+          "diplomacia",
+          "mídia",
+          "política municipal",
+          "estadual ou nacional"
+        ]
+      },
+      {
+        "id": "mechanics-especializacoes-especializacoes-de-tecnologia",
+        "title": "Especializações de Tecnologia",
+        "intro": "Especializações",
+        "body": "Exemplos para Tecnologia segundo Westhaven. Escolha um recorte que não se aplique a todos os testes da Habilidade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 38",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Especializações",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "38",
+        "skillId": "habilidades-mentais-tecnologia",
+        "specialties": [
+          "Artilharia",
+          "codificação",
+          "construção de computadores",
+          "data mining",
+          "hackear",
+          "redes",
+          "telefonia",
+          "sistemas de vigilância"
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-adversario",
+        "title": "Vantagens e desvantagens · Adversário",
+        "intro": "Vantagens e desvantagens",
+        "body": "Dívidas e ressentimentos que voltam à não vida. As duas opções desta seção são específicas de Ancillae.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 46",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "46",
+        "traits": [
+          {
+            "name": "Cria vergonhosa",
+            "kind": "Defeito",
+            "page": 46,
+            "cost": "1"
+          },
+          {
+            "name": "Touchstone abraçada por seus inimigos",
+            "kind": "Defeito",
+            "page": 46,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-aliados-e-inimigos",
+        "title": "Vantagens e desvantagens · Aliados e inimigos",
+        "intro": "Vantagens e desvantagens",
+        "body": "Avalie quem presta ajuda e em quanto tempo. A Efetividade mede a capacidade dos aliados mortais e a Confiabilidade indica se estarão presentes quando convocados.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 46",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "46",
+        "traits": [
+          {
+            "name": "Aliados — Efetividade",
+            "kind": "Antecedente",
+            "cost": "1 a 4",
+            "page": 46
+          },
+          {
+            "name": "Aliados — Confiabilidade",
+            "kind": "Antecedente",
+            "cost": "1 a 3",
+            "page": 46
+          },
+          {
+            "name": "Duas caras",
+            "kind": "Qualidade",
+            "page": 46,
+            "cost": "1"
+          },
+          {
+            "name": "Espírito irmão",
+            "kind": "Qualidade",
+            "page": 46,
+            "cost": "3"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-alimentacao",
+        "title": "Vantagens e desvantagens · Alimentação",
+        "intro": "Vantagens e desvantagens",
+        "body": "Escolha como o vampiro encontra e consome sangue. Confira o tipo de presa, o impacto sobre a Fome e as limitações de Ressonância. “Fome destruidora” aparece entre as Qualidades, mas o próprio texto a chama de Defeito. Confirme a interpretação com o Narrador.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 47–50",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "47–50",
+        "traits": [
+          {
+            "name": "Alimentador básico",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "1"
+          },
+          {
+            "name": "Drive-thru",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "1"
+          },
+          {
+            "name": "Reconhecimento de bolsa",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "1"
+          },
+          {
+            "name": "Sabujo de Sangue",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "1"
+          },
+          {
+            "name": "Sanguessuga de humor",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "1"
+          },
+          {
+            "name": "Fome destruidora",
+            "kind": "Defeito",
+            "page": 47,
+            "cost": "1 ou 2"
+          },
+          {
+            "name": "Eloquência predatória",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "2"
+          },
+          {
+            "name": "Especialização de presa",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "2/4"
+          },
+          {
+            "name": "Esôfago de ferro",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "3"
+          },
+          {
+            "name": "Sonóforo",
+            "kind": "Qualidade",
+            "page": 47,
+            "cost": "3"
+          },
+          {
+            "name": "Caçador mal adaptativo",
+            "kind": "Defeito",
+            "page": 47,
+            "cost": "1"
+          },
+          {
+            "name": "Cegueira à Ressonância",
+            "kind": "Defeito",
+            "page": 48,
+            "cost": "1"
+          },
+          {
+            "name": "Estômago atrofiado",
+            "kind": "Defeito",
+            "page": 48,
+            "cost": "1"
+          },
+          {
+            "name": "Exclusão de presa",
+            "kind": "Defeito",
+            "page": 48,
+            "cost": "1"
+          },
+          {
+            "name": "Fome agoniante",
+            "kind": "Defeito",
+            "page": 48,
+            "cost": "1"
+          },
+          {
+            "name": "Fome dolorida",
+            "kind": "Defeito",
+            "page": 48,
+            "cost": "1"
+          },
+          {
+            "name": "Sede do matusalém",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "1"
+          },
+          {
+            "name": "Sensibilidade a Ressonância",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "1"
+          },
+          {
+            "name": "Seringueiro",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "1"
+          },
+          {
+            "name": "Viciado em Ressonância",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "1"
+          },
+          {
+            "name": "Alimentação desleixada",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Beijo da mania",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Fazendeiro",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Glutão",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Organívoro",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Paleta morta",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Preferência datada",
+            "kind": "Defeito",
+            "page": 49,
+            "cost": "2"
+          },
+          {
+            "name": "Ressonância mímica",
+            "kind": "Defeito",
+            "page": 50,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-arcaico",
+        "title": "Vantagens e desvantagens · Arcaico",
+        "intro": "Vantagens e desvantagens",
+        "body": "Defina quais conhecimentos sobreviveram à passagem dos séculos e onde a distância em relação ao presente atrapalha.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 50–51",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "50–51",
+        "traits": [
+          {
+            "name": "Guardião da história",
+            "kind": "Qualidade",
+            "page": 50,
+            "cost": "1"
+          },
+          {
+            "name": "Fobia de luto",
+            "kind": "Defeito",
+            "page": 50,
+            "cost": "1"
+          },
+          {
+            "name": "Truques velhos",
+            "kind": "Defeito",
+            "page": 50,
+            "cost": "1"
+          },
+          {
+            "name": "Vivendo no passado",
+            "kind": "Defeito",
+            "page": 50,
+            "cost": "1"
+          },
+          {
+            "name": "Arcaico",
+            "kind": "Defeito",
+            "page": 51,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-contagio",
+        "title": "Vantagens e desvantagens · Contágio",
+        "intro": "Vantagens e desvantagens",
+        "body": "Registre a doença e as circunstâncias em que a alimentação expõe outras pessoas.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 51",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "51",
+        "traits": [
+          {
+            "name": "Vetor de doença",
+            "kind": "Defeito",
+            "page": 51,
+            "cost": "1"
+          },
+          {
+            "name": "Portador da peste",
+            "kind": "Defeito",
+            "page": 51,
+            "cost": "1/2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-contatos",
+        "title": "Vantagens e desvantagens · Contatos",
+        "intro": "Vantagens e desvantagens",
+        "body": "Escolha uma fonte mortal, sua área de atuação e qual favor ela espera em troca. Os pontos refletem o alcance do que pode obter.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 51",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "51",
+        "traits": [
+          {
+            "name": "Contatos",
+            "kind": "Antecedente",
+            "cost": "1 a 3",
+            "page": 51
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-diablerie",
+        "title": "Vantagens e desvantagens · Diablerie",
+        "intro": "Vantagens e desvantagens",
+        "body": "Estes Defeitos tratam das consequências de consumir a essência de outro vampiro. Confira os requisitos antes de adotá-los.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 51",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "51",
+        "traits": [
+          {
+            "name": "Diablerista ruidoso",
+            "kind": "Defeito",
+            "page": 51,
+            "cost": "1"
+          },
+          {
+            "name": "Perdição herdada",
+            "kind": "Defeito",
+            "page": 51,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-fama",
+        "title": "Vantagens e desvantagens · Fama",
+        "intro": "Vantagens e desvantagens",
+        "body": "Indique o público que reconhece o personagem. Diferencie notoriedade favorável, reputação negativa e fatos que poucos conhecem.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 52",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "52",
+        "traits": [
+          {
+            "name": "Fama",
+            "kind": "Antecedente",
+            "cost": "1 a 5",
+            "page": 52
+          },
+          {
+            "name": "Fama duradoura",
+            "kind": "Qualidade",
+            "page": 52,
+            "cost": "1"
+          },
+          {
+            "name": "Influencer",
+            "kind": "Qualidade",
+            "page": 52,
+            "cost": "1"
+          },
+          {
+            "name": "Banido de...",
+            "kind": "Defeito",
+            "page": 52,
+            "cost": "1/3"
+          },
+          {
+            "name": "Segredo sombrio",
+            "kind": "Defeito",
+            "page": 52,
+            "cost": "1/3"
+          },
+          {
+            "name": "Infâmia",
+            "kind": "Defeito",
+            "page": 52,
+            "cost": "2/4"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-imposicoes",
+        "title": "Vantagens e desvantagens · Imposições",
+        "intro": "Vantagens e desvantagens",
+        "body": "Condições de admissão impostas sobretudo a Lasombra que buscam entrar na Camarilla. Combine a autoridade, a obrigação e as consequências.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 52–54",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "52–54",
+        "traits": [
+          {
+            "name": "Imposição de favores",
+            "kind": "Defeito",
+            "page": 53,
+            "cost": "1"
+          },
+          {
+            "name": "Imposição de inocência",
+            "kind": "Defeito",
+            "page": 53,
+            "cost": "1"
+          },
+          {
+            "name": "Imposição de valentia",
+            "kind": "Defeito",
+            "page": 53,
+            "cost": "1"
+          },
+          {
+            "name": "Imposição de máscara",
+            "kind": "Defeito",
+            "page": 53,
+            "cost": "1/2"
+          },
+          {
+            "name": "Imposição de prosperidade",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "1/2"
+          },
+          {
+            "name": "Imposição de sangue",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "1/2"
+          },
+          {
+            "name": "Imposição de algemas",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          },
+          {
+            "name": "Imposição de coletividade",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          },
+          {
+            "name": "Imposição de congregação",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          },
+          {
+            "name": "Imposição de dever",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          },
+          {
+            "name": "Imposição de marca",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          },
+          {
+            "name": "Imposição de poder",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          },
+          {
+            "name": "Imposição de servidão",
+            "kind": "Defeito",
+            "page": 54,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-influencia",
+        "title": "Vantagens e desvantagens · Influência",
+        "intro": "Vantagens e desvantagens",
+        "body": "Delimite a instituição ou área da sociedade mortal em que exerce influência. A posição dentro da sociedade vampírica é registrada em Status.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 54–55",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "54–55",
+        "traits": [
+          {
+            "name": "Influência",
+            "kind": "Antecedente",
+            "cost": "1 a 5",
+            "page": 54
+          },
+          {
+            "name": "Intocável",
+            "kind": "Qualidade",
+            "page": 54,
+            "cost": "5"
+          },
+          {
+            "name": "Malquisto",
+            "kind": "Defeito",
+            "page": 55,
+            "cost": "1"
+          },
+          {
+            "name": "Prestação de débitos",
+            "kind": "Defeito",
+            "page": 55,
+            "cost": "1"
+          },
+          {
+            "name": "Desprezado",
+            "kind": "Defeito",
+            "page": 55,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-lacaios",
+        "title": "Vantagens e desvantagens · Lacaios",
+        "intro": "Vantagens e desvantagens",
+        "body": "Descreva o serviço prestado, a competência e a autonomia de cada lacaio. Registre eventuais conflitos de lealdade.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 55–56",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "55–56",
+        "traits": [
+          {
+            "name": "Lacaios",
+            "kind": "Antecedente",
+            "cost": "1 a 3",
+            "page": 55
+          },
+          {
+            "name": "Dublê",
+            "kind": "Qualidade",
+            "page": 55,
+            "cost": "1"
+          },
+          {
+            "name": "Carniçal rancoroso",
+            "kind": "Defeito",
+            "page": 55,
+            "cost": "1"
+          },
+          {
+            "name": "Perseguidores",
+            "kind": "Defeito",
+            "page": 56,
+            "cost": "1"
+          },
+          {
+            "name": "Lacaio comunal",
+            "kind": "Defeito",
+            "page": 56,
+            "cost": "1 a 3"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-laco",
+        "title": "Vantagens e desvantagens · Laço",
+        "intro": "Vantagens e desvantagens",
+        "body": "Confira como cada traço altera a resistência, a duração ou as consequências do Laço de Sangue.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 56–57",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "56–57",
+        "traits": [
+          {
+            "name": "Laço curto",
+            "kind": "Qualidade",
+            "page": 56,
+            "cost": "1"
+          },
+          {
+            "name": "Laço duradouro",
+            "kind": "Qualidade",
+            "page": 56,
+            "cost": "1"
+          },
+          {
+            "name": "Resistência ao Laço",
+            "kind": "Qualidade",
+            "page": 56,
+            "cost": "1/3"
+          },
+          {
+            "name": "Comedor de grilhões",
+            "kind": "Qualidade",
+            "page": 56,
+            "cost": "2"
+          },
+          {
+            "name": "Laço mais profundo",
+            "kind": "Qualidade",
+            "page": 57,
+            "cost": "2"
+          },
+          {
+            "name": "Laços de fidelidade",
+            "kind": "Qualidade",
+            "page": 57,
+            "cost": "3"
+          },
+          {
+            "name": "À prova de Laço",
+            "kind": "Qualidade",
+            "page": 57,
+            "cost": "5"
+          },
+          {
+            "name": "Laço longo",
+            "kind": "Defeito",
+            "page": 57,
+            "cost": "1"
+          },
+          {
+            "name": "Viciado em Laço",
+            "kind": "Defeito",
+            "page": 57,
+            "cost": "1"
+          },
+          {
+            "name": "Capricho animal",
+            "kind": "Defeito",
+            "page": 57,
+            "cost": "2"
+          },
+          {
+            "name": "Escravo do Laço",
+            "kind": "Defeito",
+            "page": 57,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-ligacoes-consanguineas",
+        "title": "Vantagens e desvantagens · Ligações consanguíneas",
+        "intro": "Vantagens e desvantagens",
+        "body": "Identifique o parentesco de sangue relevante e as restrições de linhagem antes de escolher a opção.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 57–58",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "57–58",
+        "traits": [
+          {
+            "name": "Influência consanguínea",
+            "kind": "Qualidade",
+            "page": 57,
+            "cost": "2"
+          },
+          {
+            "name": "Senso consanguíneo",
+            "kind": "Qualidade",
+            "page": 57,
+            "cost": "2"
+          },
+          {
+            "name": "Pecados dos pais",
+            "kind": "Qualidade",
+            "page": 57,
+            "cost": "2/3"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-linguistica",
+        "title": "Vantagens e desvantagens · Linguística",
+        "intro": "Vantagens e desvantagens",
+        "body": "Anote os idiomas específicos e distinga a fluência oral da capacidade de ler e escrever.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 58",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "58",
+        "traits": [
+          {
+            "name": "Língua extra",
+            "kind": "Qualidade",
+            "page": 58,
+            "cost": "1"
+          },
+          {
+            "name": "Línguas mortas",
+            "kind": "Qualidade",
+            "page": 58,
+            "cost": "1"
+          },
+          {
+            "name": "Poliglota",
+            "kind": "Qualidade",
+            "page": 58,
+            "cost": "1"
+          },
+          {
+            "name": "Analfabeto",
+            "kind": "Defeito",
+            "page": 58,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-mascara",
+        "title": "Vantagens e desvantagens · Máscara",
+        "intro": "Vantagens e desvantagens",
+        "body": "Defina a identidade civil de cobertura, os documentos disponíveis e o risco de associá-los à identidade anterior.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 58",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "58",
+        "traits": [
+          {
+            "name": "Máscara",
+            "kind": "Antecedente",
+            "cost": "1 a 2",
+            "page": 58
+          },
+          {
+            "name": "Zerado",
+            "kind": "Qualidade",
+            "page": 58,
+            "cost": "1"
+          },
+          {
+            "name": "Sapateiro",
+            "kind": "Qualidade",
+            "page": 58,
+            "cost": "1"
+          },
+          {
+            "name": "Cadáver identificado",
+            "kind": "Defeito",
+            "page": 58,
+            "cost": "1"
+          },
+          {
+            "name": "Corpo Frio identificado",
+            "kind": "Defeito",
+            "page": 58,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-mawla",
+        "title": "Vantagens e desvantagens · Mawla",
+        "intro": "Vantagens e desvantagens",
+        "body": "Descreva o mentor vampírico, o apoio que oferece e as obrigações envolvidas. O Adversário representa a relação hostil.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 59",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "59",
+        "traits": [
+          {
+            "name": "Mawla",
+            "kind": "Antecedente",
+            "cost": "1 a 5",
+            "page": 59
+          },
+          {
+            "name": "Mestre secreto",
+            "kind": "Defeito",
+            "page": 59,
+            "cost": "1"
+          },
+          {
+            "name": "Adversário",
+            "kind": "Defeito",
+            "page": 59,
+            "cost": "1/5"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-mistico",
+        "title": "Vantagens e desvantagens · Místico",
+        "intro": "Vantagens e desvantagens",
+        "body": "Inclui peculiaridades sobrenaturais do sangue, do sono e do corpo. Para um objeto de poder, registre também o objeto e suas condições de uso.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 59–63",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "59–63",
+        "traits": [
+          {
+            "name": "Madrugador",
+            "kind": "Qualidade",
+            "page": 59,
+            "cost": "1"
+          },
+          {
+            "name": "Sanguessuga de Linha de Ley",
+            "kind": "Qualidade",
+            "page": 59,
+            "cost": "1"
+          },
+          {
+            "name": "Sono do morto",
+            "kind": "Qualidade",
+            "page": 59,
+            "cost": "1"
+          },
+          {
+            "name": "Místico do Vazio",
+            "kind": "Qualidade",
+            "page": 59,
+            "cost": "1/2"
+          },
+          {
+            "name": "Objeto de poder",
+            "kind": "Qualidade",
+            "page": 59,
+            "cost": "1/3"
+          },
+          {
+            "name": "Diablerie em bando",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Fome fria",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Ingerir comida",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Instinto de roedor",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Modo nuit",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Sangue é vida",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Vínculo fantasma",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "2"
+          },
+          {
+            "name": "Rubor persistente",
+            "kind": "Qualidade",
+            "page": 60,
+            "cost": "3"
+          },
+          {
+            "name": "Sorte do diabo",
+            "kind": "Qualidade",
+            "page": 61,
+            "cost": "4"
+          },
+          {
+            "name": "Abraço miserável",
+            "kind": "Defeito",
+            "page": 61,
+            "cost": "1"
+          },
+          {
+            "name": "Antipatia animal",
+            "kind": "Defeito",
+            "page": 61,
+            "cost": "1"
+          },
+          {
+            "name": "Comunhão profana",
+            "kind": "Defeito",
+            "page": 61,
+            "cost": "1"
+          },
+          {
+            "name": "Dois mestres",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Estigma",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Objeto amaldiçoado",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Perdição folclórica",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Preso ao solo",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Rubor resistente",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Sangue do homem morto",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Sono do morto",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Tabu folclórico",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Vazio interior",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "1"
+          },
+          {
+            "name": "Carne cadavérica",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "2"
+          },
+          {
+            "name": "Decadência faminta",
+            "kind": "Defeito",
+            "page": 62,
+            "cost": "2"
+          },
+          {
+            "name": "Duplamente amaldiçoado",
+            "kind": "Defeito",
+            "page": 63,
+            "cost": "2"
+          },
+          {
+            "name": "Inumanidade distorcida",
+            "kind": "Defeito",
+            "page": 63,
+            "cost": "2"
+          },
+          {
+            "name": "Isca de estaca",
+            "kind": "Defeito",
+            "page": 63,
+            "cost": "2"
+          },
+          {
+            "name": "Sono putrefato",
+            "kind": "Defeito",
+            "page": 63,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-psicologico",
+        "title": "Vantagens e desvantagens · Psicológico",
+        "intro": "Vantagens e desvantagens",
+        "body": "Registre gatilhos, reações e limites das opções ligadas à Besta, à fé, ao autocontrole e às emoções.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 63–66",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "63–66",
+        "traits": [
+          {
+            "name": "Amor falso",
+            "kind": "Qualidade",
+            "page": 63,
+            "cost": "1"
+          },
+          {
+            "name": "Besta acalentada",
+            "kind": "Qualidade",
+            "page": 63,
+            "cost": "1"
+          },
+          {
+            "name": "Frenesi catártico",
+            "kind": "Qualidade",
+            "page": 63,
+            "cost": "1"
+          },
+          {
+            "name": "Fanatismo",
+            "kind": "Qualidade",
+            "page": 63,
+            "cost": "1/3"
+          },
+          {
+            "name": "Penitência",
+            "kind": "Qualidade",
+            "page": 63,
+            "cost": "1/5"
+          },
+          {
+            "name": "Artista torturado",
+            "kind": "Qualidade",
+            "page": 63,
+            "cost": "2"
+          },
+          {
+            "name": "Completamente encantado",
+            "kind": "Qualidade",
+            "page": 64,
+            "cost": "2"
+          },
+          {
+            "name": "Coração selvagem",
+            "kind": "Qualidade",
+            "page": 64,
+            "cost": "2"
+          },
+          {
+            "name": "Faro para trapaças",
+            "kind": "Qualidade",
+            "page": 64,
+            "cost": "2"
+          },
+          {
+            "name": "Purgação caprichosa",
+            "kind": "Qualidade",
+            "page": 64,
+            "cost": "2"
+          },
+          {
+            "name": "Bater ou correr",
+            "kind": "Qualidade",
+            "page": 64,
+            "cost": "2/3"
+          },
+          {
+            "name": "Vontade profana",
+            "kind": "Qualidade",
+            "page": 65,
+            "cost": "2/4"
+          },
+          {
+            "name": "Existencialista criativo",
+            "kind": "Qualidade",
+            "page": 65,
+            "cost": "3"
+          },
+          {
+            "name": "Vontade temperada",
+            "kind": "Qualidade",
+            "page": 65,
+            "cost": "3"
+          },
+          {
+            "name": "Besta de hábito",
+            "kind": "Defeito",
+            "page": 65,
+            "cost": "1"
+          },
+          {
+            "name": "Crise de fé",
+            "kind": "Defeito",
+            "page": 65,
+            "cost": "1"
+          },
+          {
+            "name": "Faminto por conhecimento",
+            "kind": "Defeito",
+            "page": 65,
+            "cost": "1"
+          },
+          {
+            "name": "Farol de profanação",
+            "kind": "Defeito",
+            "page": 65,
+            "cost": "1"
+          },
+          {
+            "name": "Terríveis cicatrizes de penitência",
+            "kind": "Defeito",
+            "page": 66,
+            "cost": "1"
+          },
+          {
+            "name": "Tomador de riscos",
+            "kind": "Defeito",
+            "page": 66,
+            "cost": "1"
+          },
+          {
+            "name": "Viciado digital",
+            "kind": "Defeito",
+            "page": 66,
+            "cost": "1"
+          },
+          {
+            "name": "Romântico condenado",
+            "kind": "Defeito",
+            "page": 66,
+            "cost": "2"
+          },
+          {
+            "name": "Verme rastejante",
+            "kind": "Defeito",
+            "page": 66,
+            "cost": "2"
+          },
+          {
+            "name": "Vontade fraca",
+            "kind": "Defeito",
+            "page": 66,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-rebanho",
+        "title": "Vantagens e desvantagens · Rebanho",
+        "intro": "Vantagens e desvantagens",
+        "body": "Defina quem oferece sangue ao personagem, as Ressonâncias disponíveis e as tarefas necessárias para manter o grupo.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 66–67",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "66–67",
+        "traits": [
+          {
+            "name": "Rebanho",
+            "kind": "Antecedente",
+            "cost": "1 a 5",
+            "page": 66
+          },
+          {
+            "name": "Incomum",
+            "kind": "Qualidade",
+            "page": 67,
+            "cost": "1"
+          },
+          {
+            "name": "Resiliente",
+            "kind": "Qualidade",
+            "page": 67,
+            "cost": "1"
+          },
+          {
+            "name": "Predador manifesto",
+            "kind": "Defeito",
+            "page": 67,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-recursos",
+        "title": "Vantagens e desvantagens · Recursos",
+        "intro": "Vantagens e desvantagens",
+        "body": "Descreva a fonte e a disponibilidade do patrimônio, incluindo quem pode rastrear ou restringir o acesso.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 67",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "67",
+        "traits": [
+          {
+            "name": "Recursos",
+            "kind": "Antecedente",
+            "cost": "1 a 5",
+            "page": 67
+          },
+          {
+            "name": "Destituído",
+            "kind": "Defeito",
+            "page": 67,
+            "cost": "1"
+          },
+          {
+            "name": "Marcado",
+            "kind": "Defeito",
+            "page": 67,
+            "cost": "1"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-refugio",
+        "title": "Vantagens e desvantagens · Refúgio",
+        "intro": "Vantagens e desvantagens",
+        "body": "Registre o nível básico de segurança, espaço e privacidade. As instalações, proteções, limitações e opções de mobilidade são escolhidas separadamente.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 67–72",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "67–72",
+        "traits": [
+          {
+            "name": "Refúgio",
+            "kind": "Antecedente",
+            "cost": "1 a 3",
+            "page": 67
+          },
+          {
+            "name": "Arsenal oculto",
+            "kind": "Qualidade",
+            "page": 68
+          },
+          {
+            "name": "Biblioteca",
+            "kind": "Qualidade",
+            "page": 68
+          },
+          {
+            "name": "Cela",
+            "kind": "Qualidade",
+            "page": 68
+          },
+          {
+            "name": "Clientela",
+            "kind": "Qualidade",
+            "page": 68
+          },
+          {
+            "name": "Covil secreto",
+            "kind": "Qualidade",
+            "page": 68
+          },
+          {
+            "name": "Estabelecimento de negócios",
+            "kind": "Qualidade",
+            "page": 69
+          },
+          {
+            "name": "Furcus",
+            "kind": "Qualidade",
+            "page": 69
+          },
+          {
+            "name": "Laboratório",
+            "kind": "Qualidade",
+            "page": 69
+          },
+          {
+            "name": "Localização",
+            "kind": "Qualidade",
+            "page": 69
+          },
+          {
+            "name": "Luxo",
+            "kind": "Qualidade",
+            "page": 69
+          },
+          {
+            "name": "Oficina",
+            "kind": "Qualidade",
+            "page": 69
+          },
+          {
+            "name": "Ótima acústica",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Ponto noturno",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Poterna",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Proteção",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Sala de operações",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Santuário",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Sistema de segurança",
+            "kind": "Qualidade",
+            "page": 70
+          },
+          {
+            "name": "Solo sagrado",
+            "kind": "Qualidade",
+            "page": 71
+          },
+          {
+            "name": "Vigilância",
+            "kind": "Qualidade",
+            "page": 71
+          },
+          {
+            "name": "Móvel",
+            "kind": "Qualidade",
+            "page": 71,
+            "cost": "1 a 3"
+          },
+          {
+            "name": "Blindado",
+            "kind": "Qualidade",
+            "page": 71,
+            "cost": "1"
+          },
+          {
+            "name": "Esconderijo do contrabandista",
+            "kind": "Qualidade",
+            "page": 71,
+            "cost": "1/2"
+          },
+          {
+            "name": "Placas extras",
+            "kind": "Qualidade",
+            "page": 71,
+            "cost": "2"
+          },
+          {
+            "name": "Assustador",
+            "kind": "Defeito",
+            "page": 71,
+            "cost": "1"
+          },
+          {
+            "name": "Assombrado",
+            "kind": "Defeito",
+            "page": 71,
+            "cost": "1"
+          },
+          {
+            "name": "Sem refúgio",
+            "kind": "Defeito",
+            "page": 72,
+            "cost": "1"
+          },
+          {
+            "name": "Nos trilhos",
+            "kind": "Defeito",
+            "page": 72,
+            "cost": "1"
+          },
+          {
+            "name": "Temperamental",
+            "kind": "Defeito",
+            "page": 72,
+            "cost": "1"
+          },
+          {
+            "name": "Comprometido",
+            "kind": "Defeito",
+            "page": 72,
+            "cost": "2"
+          },
+          {
+            "name": "Dividido",
+            "kind": "Defeito",
+            "page": 72,
+            "cost": "1/2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-status",
+        "title": "Vantagens e desvantagens · Status",
+        "intro": "Vantagens e desvantagens",
+        "body": "Indique a seita ou organização que reconhece o personagem. A posição em um grupo pode não valer em outro.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 72–73",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "72–73",
+        "traits": [
+          {
+            "name": "Status",
+            "kind": "Antecedente",
+            "cost": "1 a 5",
+            "page": 72
+          },
+          {
+            "name": "Trégua",
+            "kind": "Qualidade",
+            "page": 72,
+            "cost": "1/2"
+          },
+          {
+            "name": "Imitador mortal",
+            "kind": "Defeito",
+            "page": 72,
+            "cost": "1"
+          },
+          {
+            "name": "Suspeito",
+            "kind": "Defeito",
+            "page": 73,
+            "cost": "1"
+          },
+          {
+            "name": "Segregado",
+            "kind": "Defeito",
+            "page": 73,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-uso-de-substancia",
+        "title": "Vantagens e desvantagens · Uso de substância",
+        "intro": "Vantagens e desvantagens",
+        "body": "Defina a substância e os testes afetados pelo estado da última presa.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 73",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "73",
+        "traits": [
+          {
+            "name": "Viciado funcional",
+            "kind": "Qualidade",
+            "page": 73,
+            "cost": "1"
+          },
+          {
+            "name": "Dependência",
+            "kind": "Defeito",
+            "page": 73,
+            "cost": "1"
+          },
+          {
+            "name": "Vício incurável",
+            "kind": "Defeito",
+            "page": 73,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-visual",
+        "title": "Vantagens e desvantagens · Visual",
+        "intro": "Vantagens e desvantagens",
+        "body": "Anote quais traços físicos influenciam a reação de outras pessoas e em que circunstâncias se tornam perceptíveis.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 73–75",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "73–75",
+        "traits": [
+          {
+            "name": "Característica notável",
+            "kind": "Qualidade",
+            "page": 73,
+            "cost": "1"
+          },
+          {
+            "name": "Cheiro de carne",
+            "kind": "Qualidade",
+            "page": 73,
+            "cost": "1"
+          },
+          {
+            "name": "Face famosa",
+            "kind": "Qualidade",
+            "page": 73,
+            "cost": "1"
+          },
+          {
+            "name": "Garoto da cena",
+            "kind": "Qualidade",
+            "page": 74,
+            "cost": "1"
+          },
+          {
+            "name": "Ingênuo",
+            "kind": "Qualidade",
+            "page": 74,
+            "cost": "1"
+          },
+          {
+            "name": "Rosa imaculada",
+            "kind": "Qualidade",
+            "page": 74,
+            "cost": "1"
+          },
+          {
+            "name": "Semblante do matusalém",
+            "kind": "Qualidade",
+            "page": 74,
+            "cost": "1/2"
+          },
+          {
+            "name": "Belo",
+            "kind": "Qualidade",
+            "page": 74,
+            "cost": "2"
+          },
+          {
+            "name": "A noite toda",
+            "kind": "Qualidade",
+            "page": 74,
+            "cost": "2/4"
+          },
+          {
+            "name": "Deslumbrante",
+            "kind": "Qualidade",
+            "page": 75,
+            "cost": "4"
+          },
+          {
+            "name": "Feio",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "1"
+          },
+          {
+            "name": "Fedido",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "1"
+          },
+          {
+            "name": "Má-formação",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "1"
+          },
+          {
+            "name": "Transparente",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "1"
+          },
+          {
+            "name": "Florescer póstumo",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "1"
+          },
+          {
+            "name": "Insulto à natureza",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "2"
+          },
+          {
+            "name": "Obsceno",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "2"
+          },
+          {
+            "name": "Repulsivo",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "2"
+          },
+          {
+            "name": "Rosto que não pisca",
+            "kind": "Defeito",
+            "page": 75,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-geral",
+        "title": "Vantagens e desvantagens · Geral",
+        "intro": "Vantagens e desvantagens",
+        "body": "Opções de preparação, reputação e atividade profissional. Defina os recursos e contatos que justificam cada escolha.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 75–76",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "75–76",
+        "traits": [
+          {
+            "name": "Checar o porta-malas",
+            "kind": "Qualidade",
+            "page": 75,
+            "cost": "1"
+          },
+          {
+            "name": "Mentira contada mil vezes",
+            "kind": "Qualidade",
+            "page": 76,
+            "cost": "1"
+          },
+          {
+            "name": "Trabalhador paralelo",
+            "kind": "Qualidade",
+            "page": 76,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-caitiff",
+        "title": "Vantagens e desvantagens · Caitiff",
+        "intro": "Vantagens e desvantagens",
+        "body": "Opções próprias dos Caitiff. Confira os requisitos de linhagem e as combinações incompatíveis.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 76–78",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "76–78",
+        "traits": [
+          {
+            "name": "Marca de Caim",
+            "kind": "Qualidade",
+            "page": 76,
+            "cost": "2"
+          },
+          {
+            "name": "Tordo",
+            "kind": "Qualidade",
+            "page": 76,
+            "cost": "3"
+          },
+          {
+            "name": "Tio de presas",
+            "kind": "Qualidade",
+            "page": 76,
+            "cost": "3"
+          },
+          {
+            "name": "Sangue favorecido",
+            "kind": "Qualidade",
+            "page": 77,
+            "cost": "4"
+          },
+          {
+            "name": "Marcado pelo sol",
+            "kind": "Qualidade",
+            "page": 77,
+            "cost": "5"
+          },
+          {
+            "name": "Liquidador",
+            "kind": "Defeito",
+            "page": 77,
+            "cost": "1"
+          },
+          {
+            "name": "Marcado por palavras",
+            "kind": "Defeito",
+            "page": 77,
+            "cost": "1"
+          },
+          {
+            "name": "Sangue confuso",
+            "kind": "Defeito",
+            "page": 77,
+            "cost": "1"
+          },
+          {
+            "name": "Maldição de Clã",
+            "kind": "Defeito",
+            "page": 77,
+            "cost": "2"
+          },
+          {
+            "name": "Peão de dívidas",
+            "kind": "Defeito",
+            "page": 78,
+            "cost": "2"
+          },
+          {
+            "name": "Presságio ambulante",
+            "kind": "Defeito",
+            "page": 78,
+            "cost": "2"
+          },
+          {
+            "name": "Sangue imundo",
+            "kind": "Defeito",
+            "page": 78,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-sangues-ralos",
+        "title": "Vantagens e desvantagens · Sangues-Ralos",
+        "intro": "Vantagens e desvantagens",
+        "body": "Apenas para Sangues-Ralos. Estas Qualidades e Defeitos formam pares, sem custo em pontos. Escolha uma contrapartida para cada opção.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 78–82",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "78–82",
+        "traits": [
+          {
+            "name": "Camaradas Anarchs",
+            "kind": "Qualidade",
+            "page": 78,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Contato na Camarilla",
+            "kind": "Qualidade",
+            "page": 78,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Sangue agregador",
+            "kind": "Qualidade",
+            "page": 78,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Bebedor diurno",
+            "kind": "Qualidade",
+            "page": 78,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Afinidade com Disciplina",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Semblante de vida",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Alquimista Sangue-Ralo",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Resiliência vampírica",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Sangue abominável",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "À prova de fé",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Apetite baixo",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Sonhador lúcido",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Semblante da mortalidade",
+            "kind": "Qualidade",
+            "page": 79,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Alimentador rápido",
+            "kind": "Qualidade",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Dente de leite",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Temperamento Bestial",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Marcado pela Camarilla",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Maldição de Clã",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Carne morta",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Fragilidade mortal",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Segregado pelos Anarch",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Dependente de Vitae",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Heliofobia",
+            "kind": "Defeito",
+            "page": 80,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Terrores noturnos",
+            "kind": "Defeito",
+            "page": 81,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Portador da praga",
+            "kind": "Defeito",
+            "page": 81,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Bebedor descuidado",
+            "kind": "Defeito",
+            "page": 81,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Predestinado ao sol",
+            "kind": "Defeito",
+            "page": 82,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Dica sobrenatural",
+            "kind": "Defeito",
+            "page": 82,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Presença crepuscular",
+            "kind": "Defeito",
+            "page": 82,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Fome inacabável",
+            "kind": "Defeito",
+            "page": 82,
+            "cost": "Sem pontos"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-coterie",
+        "title": "Vantagens e desvantagens · Coterie",
+        "intro": "Vantagens e desvantagens",
+        "body": "Cada personagem pode comprar a Qualidade de coterie correspondente ao seu clã ou condição. Confira quem recebe o benefício e a frequência de uso.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 82–84",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "82–84",
+        "traits": [
+          {
+            "name": "Chamado do dever",
+            "kind": "Qualidade",
+            "page": 82,
+            "clan": "Banu haqim",
+            "cost": "2"
+          },
+          {
+            "name": "Beber para curar a ressaca",
+            "kind": "Qualidade",
+            "page": 82,
+            "clan": "Brujah",
+            "cost": "1"
+          },
+          {
+            "name": "Táticas de bando",
+            "kind": "Qualidade",
+            "page": 82,
+            "clan": "Gangrel",
+            "cost": "3"
+          },
+          {
+            "name": "Ars moriendi",
+            "kind": "Qualidade",
+            "page": 82,
+            "clan": "Hecata",
+            "cost": "2"
+          },
+          {
+            "name": "A todo custo",
+            "kind": "Qualidade",
+            "page": 82,
+            "clan": "Lasombra",
+            "cost": "2"
+          },
+          {
+            "name": "Tudo está conectado",
+            "kind": "Qualidade",
+            "page": 82,
+            "clan": "Malkavian",
+            "cost": "3"
+          },
+          {
+            "name": "Discernir",
+            "kind": "Qualidade",
+            "page": 83,
+            "clan": "Ministério de Set",
+            "cost": "1"
+          },
+          {
+            "name": "Contato contextual",
+            "kind": "Qualidade",
+            "page": 83,
+            "clan": "Nosferatu",
+            "cost": "2"
+          },
+          {
+            "name": "Criptoleto",
+            "kind": "Qualidade",
+            "page": 83,
+            "clan": "Ravnos",
+            "cost": "3"
+          },
+          {
+            "name": "Contenção",
+            "kind": "Qualidade",
+            "page": 83,
+            "clan": "Salubri",
+            "cost": "1"
+          },
+          {
+            "name": "Acesso total",
+            "kind": "Qualidade",
+            "page": 83,
+            "clan": "Toreador",
+            "cost": "1"
+          },
+          {
+            "name": "Gestão de conhecimentos multinível",
+            "kind": "Qualidade",
+            "page": 83,
+            "clan": "Tremere",
+            "cost": "2"
+          },
+          {
+            "name": "Hospitalidade do velho mundo",
+            "kind": "Qualidade",
+            "page": 84,
+            "clan": "Tzimisce",
+            "cost": "2"
+          },
+          {
+            "name": "Legados vampíricos",
+            "kind": "Qualidade",
+            "page": 84,
+            "clan": "Ventrue",
+            "cost": "2"
+          },
+          {
+            "name": "Vitae versátil",
+            "kind": "Qualidade",
+            "page": 84,
+            "clan": "Caitiff",
+            "cost": "2"
+          },
+          {
+            "name": "Coração mortal",
+            "kind": "Qualidade",
+            "page": 84,
+            "clan": "Sangues-ralos",
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-cultos",
+        "title": "Vantagens e desvantagens · Cultos",
+        "intro": "Vantagens e desvantagens",
+        "body": "Vínculos religiosos, funções e conflitos com a comunidade de um culto. Identifique a fé e o grupo envolvidos.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 84–85",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "84–85",
+        "traits": [
+          {
+            "name": "Textos apócrifos",
+            "kind": "Qualidade",
+            "page": 84,
+            "cost": "1"
+          },
+          {
+            "name": "Pregador viajante",
+            "kind": "Qualidade",
+            "page": 84,
+            "cost": "2"
+          },
+          {
+            "name": "Artista inspirado",
+            "kind": "Qualidade",
+            "page": 84,
+            "cost": "3"
+          },
+          {
+            "name": "Textos apócrifos",
+            "kind": "Defeito",
+            "page": 84,
+            "cost": "1"
+          },
+          {
+            "name": "Sem fé",
+            "kind": "Defeito",
+            "page": 84,
+            "cost": "2"
+          },
+          {
+            "name": "Excomungado",
+            "kind": "Defeito",
+            "page": 85,
+            "cost": "2/5"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-borralheiros",
+        "title": "Vantagens e desvantagens · Borralheiros",
+        "intro": "Vantagens e desvantagens",
+        "body": "Opções relacionadas ao Borralho. Consulte as restrições da crônica para os efeitos sobre sangue e memória.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 85–86",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "85–86",
+        "traits": [
+          {
+            "name": "Influenciador",
+            "kind": "Qualidade",
+            "page": 85,
+            "cost": "2"
+          },
+          {
+            "name": "Memórias dos caídos",
+            "kind": "Qualidade",
+            "page": 85,
+            "cost": "2"
+          },
+          {
+            "name": "Viciado em Borralho",
+            "kind": "Defeito",
+            "page": 86,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-bahari",
+        "title": "Vantagens e desvantagens · Bahari",
+        "intro": "Vantagens e desvantagens",
+        "body": "Registre o jardim e a comunidade das Bahari ou os requisitos da Canção da Mãe Sombria.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 86",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "86",
+        "traits": [
+          {
+            "name": "Jardineiro",
+            "kind": "Qualidade",
+            "page": 86,
+            "cost": "1/5"
+          },
+          {
+            "name": "Canção da Mãe Sombria",
+            "kind": "Qualidade",
+            "page": 86,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-igreja-de-caim",
+        "title": "Vantagens e desvantagens · Igreja de Caim",
+        "intro": "Vantagens e desvantagens",
+        "body": "Confira as condições da resistência ao fogo e as restrições do Cisma para Lasombra.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 86",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "86",
+        "traits": [
+          {
+            "name": "Resistente ao fogo",
+            "kind": "Qualidade",
+            "page": 86,
+            "cost": "1"
+          },
+          {
+            "name": "Cisma (Lasombra)",
+            "kind": "Defeito",
+            "page": 86,
+            "cost": "1"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-igreja-de-set",
+        "title": "Vantagens e desvantagens · Igreja de Set",
+        "intro": "Vantagens e desvantagens",
+        "body": "Traços ligados à atuação dos seguidores de Set. Anote a situação em que o benefício ou o alarme se manifesta.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 87",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "87",
+        "traits": [
+          {
+            "name": "Facilitador",
+            "kind": "Qualidade",
+            "page": 87,
+            "cost": "1"
+          },
+          {
+            "name": "Meter o pé",
+            "kind": "Qualidade",
+            "page": 87,
+            "cost": "1"
+          },
+          {
+            "name": "Vigilante",
+            "kind": "Qualidade",
+            "page": 87,
+            "cost": "2"
+          },
+          {
+            "name": "Alarmes falsos",
+            "kind": "Defeito",
+            "page": 87,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-culto-de-shalim",
+        "title": "Vantagens e desvantagens · Culto de Shalim",
+        "intro": "Vantagens e desvantagens",
+        "body": "Opções de interpretação, percepção e convívio ligadas ao Culto de Shalim.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 87",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "87",
+        "traits": [
+          {
+            "name": "Gematria",
+            "kind": "Qualidade",
+            "page": 87,
+            "cost": "1"
+          },
+          {
+            "name": "Sussurros traiçoeiros",
+            "kind": "Qualidade",
+            "page": 87,
+            "cost": "2"
+          },
+          {
+            "name": "Vazio",
+            "kind": "Defeito",
+            "page": 87,
+            "cost": "3"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-misterios-mitraicos",
+        "title": "Vantagens e desvantagens · Mistérios Mitraicos",
+        "intro": "Vantagens e desvantagens",
+        "body": "Confira os requisitos de iniciação e os vínculos com os Mistérios Mitraicos.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 88",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "88",
+        "traits": [
+          {
+            "name": "Barganheiro",
+            "kind": "Qualidade",
+            "page": 88,
+            "cost": "1"
+          },
+          {
+            "name": "Matador de touro",
+            "kind": "Qualidade",
+            "page": 88,
+            "cost": "3"
+          },
+          {
+            "name": "Iniciado falho",
+            "kind": "Defeito",
+            "page": 88,
+            "cost": "2"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-nephilim",
+        "title": "Vantagens e desvantagens · Nephilim",
+        "intro": "Vantagens e desvantagens",
+        "body": "Opções ligadas à experiência de pertencer aos Nephilim e aos efeitos da separação.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 88",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "88",
+        "traits": [
+          {
+            "name": "Graça do Arcanjo",
+            "kind": "Qualidade",
+            "page": 88,
+            "cost": "2"
+          },
+          {
+            "name": "Saudade",
+            "kind": "Defeito",
+            "page": 88,
+            "cost": "1"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-disciplina-enraizada",
+        "title": "Vantagens e desvantagens · Disciplina enraizada",
+        "intro": "Vantagens e desvantagens",
+        "body": "Variante com consentimento do Narrador e pelo menos três níveis na Disciplina. O Defeito correspondente não rende pontos. Confira as condições da variante antes de registrar os poderes.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 88–90",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "88–90",
+        "traits": [
+          {
+            "name": "Animalismo (Indomável)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Auspícios (Pesadelos diurnos)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Celeridade (Colapso)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Dominação (Direto)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Fortitude (Tecido cicatricial)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Ofuscação (Esmaecido)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Potência (Instinto assassino)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Presença (Egomania)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Proteanismo (Estase)",
+            "kind": "Defeito",
+            "page": 89,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Feitiçaria de Sangue (Animismo sanguinário)",
+            "kind": "Defeito",
+            "page": 90,
+            "cost": "Sem pontos"
+          },
+          {
+            "name": "Oblívio (Monstruoso)",
+            "kind": "Defeito",
+            "page": 90,
+            "cost": "Sem pontos"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-mortais-e-carnicais",
+        "title": "Vantagens e desvantagens · Mortais e carniçais",
+        "intro": "Vantagens e desvantagens",
+        "body": "Opções específicas para mortais e carniçais. Verifique se o tipo de personagem atende aos requisitos.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 90–92",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "90–92",
+        "traits": [
+          {
+            "name": "Aura imprópria",
+            "kind": "Qualidade",
+            "page": 90,
+            "cost": "2"
+          },
+          {
+            "name": "Empatia de sangue",
+            "kind": "Qualidade",
+            "page": 90,
+            "cost": "2"
+          },
+          {
+            "name": "Sangue pernicioso",
+            "kind": "Defeito",
+            "page": 90,
+            "cost": "1/3"
+          },
+          {
+            "name": "Presas estranhas",
+            "kind": "Defeito",
+            "page": 90,
+            "cost": "2"
+          },
+          {
+            "name": "Vivendo no limite",
+            "kind": "Defeito",
+            "page": 91,
+            "cost": "2"
+          },
+          {
+            "name": "Maldição de Megária",
+            "kind": "Defeito",
+            "page": 91,
+            "cost": "3"
+          },
+          {
+            "name": "Vontade fraca",
+            "kind": "Defeito",
+            "page": 92,
+            "cost": "3"
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-fe-verdadeira",
+        "title": "Vantagens e desvantagens · Fé verdadeira",
+        "intro": "Vantagens e desvantagens",
+        "body": "Qualidade exclusiva de mortais. Consulte os efeitos por nível e a disputa para afastar vampiros.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 92",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "92",
+        "traits": [
+          {
+            "name": "Fé verdadeira",
+            "kind": "Qualidade",
+            "cost": "1 a 5",
+            "page": 92
+          }
+        ]
+      },
+      {
+        "id": "mechanics-vantagens-e-desvantagens-vantagens-e-desvantagens-fichas-de-conhecimento",
+        "title": "Vantagens e desvantagens · Fichas de conhecimento",
+        "intro": "Vantagens e desvantagens",
+        "body": "Vantagens associadas à história, à linhagem ou aos vínculos do personagem. A definição de cada ficha de conhecimento determina as escolhas possíveis.",
+        "edition": "5ª edição",
+        "source": "Westhaven by Night 11.0 · PDF p. 92",
+        "sourceId": "westhaven",
+        "category": "mechanics",
+        "group": "Vantagens e desvantagens",
+        "status": "Compilação de fã · consulte a mesa",
+        "pages": "92",
+        "traits": [
+          {
+            "name": "Fichas de conhecimento",
+            "kind": "Vantagem",
+            "page": 92
+          }
+        ]
       }
     ],
     "editionLabel": "5E",
@@ -21072,6 +24256,11 @@
               "id": "experiencia-experiencia-total",
               "label": "Experiência total",
               "max": 9999
+            },
+            {
+              "id": "experiencia-gasta",
+              "label": "Experiência gasta",
+              "max": 9999
             }
           ]
         },
@@ -21086,7 +24275,657 @@
             },
             {
               "id": "anotacoes-historia-e-notas",
-              "label": "História e notas",
+              "label": "História",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Especializações",
+          "kind": "text",
+          "fields": [
+            {
+              "id": "especializacao-habilidades-fisicas-armas-brancas",
+              "label": "Especializações de Armas Brancas",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-armas-de-fogo",
+              "label": "Especializações de Armas de Fogo",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-atletismo",
+              "label": "Especializações de Atletismo",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-briga",
+              "label": "Especializações de Briga",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-conducao",
+              "label": "Especializações de Condução",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-furtividade",
+              "label": "Especializações de Furtividade",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-ladroagem",
+              "label": "Especializações de Ladroagem",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-oficios",
+              "label": "Especializações de Ofícios",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-fisicas-sobrevivencia",
+              "label": "Especializações de Sobrevivência",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-empatia-com-animais",
+              "label": "Especializações de Empatia com Animais",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-etiqueta",
+              "label": "Especializações de Etiqueta",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-intimidacao",
+              "label": "Especializações de Intimidação",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-lideranca",
+              "label": "Especializações de Liderança",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-manha",
+              "label": "Especializações de Manha",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-performance",
+              "label": "Especializações de Performance",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-persuasao",
+              "label": "Especializações de Persuasão",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-sagacidade",
+              "label": "Especializações de Sagacidade",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-sociais-subterfugio",
+              "label": "Especializações de Subterfúgio",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-ciencia",
+              "label": "Especializações de Ciência",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-erudicao",
+              "label": "Especializações de Erudição",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-financas",
+              "label": "Especializações de Finanças",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-investigacao",
+              "label": "Especializações de Investigação",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-medicina",
+              "label": "Especializações de Medicina",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-ocultismo",
+              "label": "Especializações de Ocultismo",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-percepcao",
+              "label": "Especializações de Percepção",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-politica",
+              "label": "Especializações de Política",
+              "max": 5
+            },
+            {
+              "id": "especializacao-habilidades-mentais-tecnologia",
+              "label": "Especializações de Tecnologia",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Disciplinas individuais",
+          "kind": "text",
+          "fields": [
+            {
+              "id": "disciplina-1-nome",
+              "label": "Disciplina 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-1-poder-1",
+              "label": "Disciplina 1 · Poder 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-1-poder-2",
+              "label": "Disciplina 1 · Poder 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-1-poder-3",
+              "label": "Disciplina 1 · Poder 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-1-poder-4",
+              "label": "Disciplina 1 · Poder 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-1-poder-5",
+              "label": "Disciplina 1 · Poder 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-nome",
+              "label": "Disciplina 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-poder-1",
+              "label": "Disciplina 2 · Poder 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-poder-2",
+              "label": "Disciplina 2 · Poder 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-poder-3",
+              "label": "Disciplina 2 · Poder 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-poder-4",
+              "label": "Disciplina 2 · Poder 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-poder-5",
+              "label": "Disciplina 2 · Poder 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-nome",
+              "label": "Disciplina 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-poder-1",
+              "label": "Disciplina 3 · Poder 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-poder-2",
+              "label": "Disciplina 3 · Poder 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-poder-3",
+              "label": "Disciplina 3 · Poder 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-poder-4",
+              "label": "Disciplina 3 · Poder 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-poder-5",
+              "label": "Disciplina 3 · Poder 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-nome",
+              "label": "Disciplina 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-poder-1",
+              "label": "Disciplina 4 · Poder 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-poder-2",
+              "label": "Disciplina 4 · Poder 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-poder-3",
+              "label": "Disciplina 4 · Poder 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-poder-4",
+              "label": "Disciplina 4 · Poder 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-poder-5",
+              "label": "Disciplina 4 · Poder 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-nome",
+              "label": "Disciplina 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-poder-1",
+              "label": "Disciplina 5 · Poder 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-poder-2",
+              "label": "Disciplina 5 · Poder 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-poder-3",
+              "label": "Disciplina 5 · Poder 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-poder-4",
+              "label": "Disciplina 5 · Poder 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-poder-5",
+              "label": "Disciplina 5 · Poder 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-nome",
+              "label": "Disciplina 6",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-poder-1",
+              "label": "Disciplina 6 · Poder 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-poder-2",
+              "label": "Disciplina 6 · Poder 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-poder-3",
+              "label": "Disciplina 6 · Poder 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-poder-4",
+              "label": "Disciplina 6 · Poder 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-poder-5",
+              "label": "Disciplina 6 · Poder 5",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Níveis de Disciplinas",
+          "kind": "rating",
+          "fields": [
+            {
+              "id": "disciplina-1-nivel",
+              "label": "Nível da Disciplina 1",
+              "max": 5
+            },
+            {
+              "id": "disciplina-2-nivel",
+              "label": "Nível da Disciplina 2",
+              "max": 5
+            },
+            {
+              "id": "disciplina-3-nivel",
+              "label": "Nível da Disciplina 3",
+              "max": 5
+            },
+            {
+              "id": "disciplina-4-nivel",
+              "label": "Nível da Disciplina 4",
+              "max": 5
+            },
+            {
+              "id": "disciplina-5-nivel",
+              "label": "Nível da Disciplina 5",
+              "max": 5
+            },
+            {
+              "id": "disciplina-6-nivel",
+              "label": "Nível da Disciplina 6",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Vantagens e desvantagens",
+          "kind": "text",
+          "fields": [
+            {
+              "id": "traco-1-tipo",
+              "label": "Tipo do traço 1",
+              "max": 5
+            },
+            {
+              "id": "traco-1-nome",
+              "label": "Nome do traço 1",
+              "max": 5
+            },
+            {
+              "id": "traco-2-tipo",
+              "label": "Tipo do traço 2",
+              "max": 5
+            },
+            {
+              "id": "traco-2-nome",
+              "label": "Nome do traço 2",
+              "max": 5
+            },
+            {
+              "id": "traco-3-tipo",
+              "label": "Tipo do traço 3",
+              "max": 5
+            },
+            {
+              "id": "traco-3-nome",
+              "label": "Nome do traço 3",
+              "max": 5
+            },
+            {
+              "id": "traco-4-tipo",
+              "label": "Tipo do traço 4",
+              "max": 5
+            },
+            {
+              "id": "traco-4-nome",
+              "label": "Nome do traço 4",
+              "max": 5
+            },
+            {
+              "id": "traco-5-tipo",
+              "label": "Tipo do traço 5",
+              "max": 5
+            },
+            {
+              "id": "traco-5-nome",
+              "label": "Nome do traço 5",
+              "max": 5
+            },
+            {
+              "id": "traco-6-tipo",
+              "label": "Tipo do traço 6",
+              "max": 5
+            },
+            {
+              "id": "traco-6-nome",
+              "label": "Nome do traço 6",
+              "max": 5
+            },
+            {
+              "id": "traco-7-tipo",
+              "label": "Tipo do traço 7",
+              "max": 5
+            },
+            {
+              "id": "traco-7-nome",
+              "label": "Nome do traço 7",
+              "max": 5
+            },
+            {
+              "id": "traco-8-tipo",
+              "label": "Tipo do traço 8",
+              "max": 5
+            },
+            {
+              "id": "traco-8-nome",
+              "label": "Nome do traço 8",
+              "max": 5
+            },
+            {
+              "id": "traco-9-tipo",
+              "label": "Tipo do traço 9",
+              "max": 5
+            },
+            {
+              "id": "traco-9-nome",
+              "label": "Nome do traço 9",
+              "max": 5
+            },
+            {
+              "id": "traco-10-tipo",
+              "label": "Tipo do traço 10",
+              "max": 5
+            },
+            {
+              "id": "traco-10-nome",
+              "label": "Nome do traço 10",
+              "max": 5
+            },
+            {
+              "id": "traco-11-tipo",
+              "label": "Tipo do traço 11",
+              "max": 5
+            },
+            {
+              "id": "traco-11-nome",
+              "label": "Nome do traço 11",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Pontos de traços",
+          "kind": "rating",
+          "fields": [
+            {
+              "id": "traco-1-pontos",
+              "label": "Pontos do traço 1",
+              "max": 5
+            },
+            {
+              "id": "traco-2-pontos",
+              "label": "Pontos do traço 2",
+              "max": 5
+            },
+            {
+              "id": "traco-3-pontos",
+              "label": "Pontos do traço 3",
+              "max": 5
+            },
+            {
+              "id": "traco-4-pontos",
+              "label": "Pontos do traço 4",
+              "max": 5
+            },
+            {
+              "id": "traco-5-pontos",
+              "label": "Pontos do traço 5",
+              "max": 5
+            },
+            {
+              "id": "traco-6-pontos",
+              "label": "Pontos do traço 6",
+              "max": 5
+            },
+            {
+              "id": "traco-7-pontos",
+              "label": "Pontos do traço 7",
+              "max": 5
+            },
+            {
+              "id": "traco-8-pontos",
+              "label": "Pontos do traço 8",
+              "max": 5
+            },
+            {
+              "id": "traco-9-pontos",
+              "label": "Pontos do traço 9",
+              "max": 5
+            },
+            {
+              "id": "traco-10-pontos",
+              "label": "Pontos do traço 10",
+              "max": 5
+            },
+            {
+              "id": "traco-11-pontos",
+              "label": "Pontos do traço 11",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Ressonância",
+          "kind": "text",
+          "fields": [
+            {
+              "id": "sangue-ressonancia",
+              "label": "Ressonância",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Crônica e clã",
+          "kind": "notes",
+          "fields": [
+            {
+              "id": "principios-da-cronica",
+              "label": "Princípios da Crônica",
+              "max": 5
+            },
+            {
+              "id": "perdicao-do-cla",
+              "label": "Perdição do Clã",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Efeitos da Potência de Sangue",
+          "kind": "text",
+          "fields": [
+            {
+              "id": "potencia-surto-de-sangue",
+              "label": "Surto de Sangue",
+              "max": 5
+            },
+            {
+              "id": "potencia-quantidade-recuperada",
+              "label": "Quantidade recuperada",
+              "max": 5
+            },
+            {
+              "id": "potencia-bonus-de-poder",
+              "label": "Bônus de poder",
+              "max": 5
+            },
+            {
+              "id": "potencia-rerrolagem-de-sangue",
+              "label": "Rerrolagem de Sangue",
+              "max": 5
+            },
+            {
+              "id": "potencia-penalidade-de-alimentacao",
+              "label": "Penalidade de alimentação",
+              "max": 5
+            },
+            {
+              "id": "potencia-gravidade-da-perdicao",
+              "label": "Gravidade da Perdição",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Biografia",
+          "kind": "text",
+          "fields": [
+            {
+              "id": "idade-verdadeira",
+              "label": "Idade verdadeira",
+              "max": 5
+            },
+            {
+              "id": "idade-aparente",
+              "label": "Idade aparente",
+              "max": 5
+            },
+            {
+              "id": "data-de-nascimento",
+              "label": "Data de nascimento",
+              "max": 5
+            },
+            {
+              "id": "data-de-morte",
+              "label": "Data de morte",
+              "max": 5
+            }
+          ]
+        },
+        {
+          "title": "Descrição",
+          "kind": "notes",
+          "fields": [
+            {
+              "id": "aparencia",
+              "label": "Aparência",
+              "max": 5
+            },
+            {
+              "id": "tracos-distintivos",
+              "label": "Traços distintivos",
+              "max": 5
+            },
+            {
+              "id": "notas",
+              "label": "Notas",
               "max": 5
             }
           ]

@@ -108,13 +108,16 @@ export function CharacterSheet({ system, route }) {
     const field = route.split("/")[5];
     if (
       route.includes("/ficha/campo/") &&
-      steps.some((step) => step.links.some(({ id }) => id === field))
+      system.sheet.groups.some((group) =>
+        group.fields.some(({ id }) => id === field),
+      )
     ) {
-      guide.current.open = true;
+      if (steps.some((step) => step.links.some(({ id }) => id === field)))
+        guide.current.open = true;
       const frame = requestAnimationFrame(() => focusField(field));
       return () => cancelAnimationFrame(frame);
     }
-  }, [route, steps]);
+  }, [route, steps, system]);
 
   function commit(next, feedback) {
     latest.current = next;

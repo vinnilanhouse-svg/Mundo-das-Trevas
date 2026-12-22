@@ -1,0 +1,399 @@
+.v5-index,
+.v5-options {
+  margin: 1.25rem 0;
+}
+.v5-index input[type="search"] {
+  width: 100%;
+  font: inherit;
+  border-radius: 5px;
+  padding: 12px 15px;
+  background: #0c151a;
+  border: 1px solid #66747e;
+  color: #fff;
+}
+.v5-options nav,
+.v5-examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+}
+.v5-options ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+}
+.v5-options .v5-examples {
+  gap: 8px;
+}
+.v5-options .v5-examples li {
+  border: 1px solid #9daba74d;
+  padding: 5px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+.v5-options .v5-examples li::first-letter {
+  text-transform: uppercase;
+}
+.v5-costs li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  gap: 6px 18px;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 14px;
+  border-bottom: 1px solid #9daba74d;
+}
+.v5-costs li strong {
+  overflow-wrap: anywhere;
+}
+.v5-costs small {
+  display: block;
+  opacity: 0.85;
+}
+.v5-costs a {
+  white-space: nowrap;
+}
+.v5-options a,
+.v5-index a {
+  text-underline-offset: 4px;
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .v5-costs li {
+    grid-template-columns: 1fr auto;
+  }
+  .v5-costs li span:first-child {
+    grid-column: 1/-1;
+  }
+}
+.v5-print {
+  display: none;
+}
+.v5-entry {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 4px;
+}
+.v5-trait,
+.v5-discipline,
+.v5-power {
+  display: grid;
+  align-items: center;
+  gap: 10px;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.v5-power {
+  grid-template-columns: auto minmax(0, 1fr);
+}
+.v5-trait {
+  grid-template-columns: minmax(125px, 1fr) minmax(0, 3fr) auto;
+}
+.v5-totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+}
+.v5-trait .sheet-field .sheet-rating,
+.v5-discipline .sheet-field .sheet-rating {
+  max-width: 100%;
+}
+@media screen {
+  .sheet-pages-vampiro .sheet-paper .v5-help {
+    color: var(--sheet-muted);
+    font: 13px/1.65 var(--sheet-body-font);
+    text-align: center;
+    margin: 8px auto 22px;
+    max-width: 690px;
+  }
+  .sheet-pages-vampiro .sheet-paper :is(.v5-help, .v5-matches, .v5-entry) a {
+    color: #ff9faf;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .sheet-pages-vampiro .sheet-paper .v5-entry a {
+    display: grid;
+    width: 30px;
+    height: 32px;
+    place-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+    font-size: 17px;
+  }
+  .sheet-pages-vampiro
+    .sheet-paper
+    :is(.v5-help, .v5-matches, .v5-entry)
+    a:hover {
+    color: white;
+  }
+  .v5-skill {
+    padding-bottom: 9px;
+  }
+  .v5-skill + .v5-skill,
+  .v5-trait + .v5-trait {
+    border-top: 1px solid var(--sheet-rule-soft);
+  }
+  .v5-trait {
+    padding: 8px 0;
+  }
+  .v5-power {
+    margin-top: 6px;
+    color: var(--sheet-muted);
+    font-size: 12px;
+  }
+  .sheet-pages-vampiro .sheet-paper :is(.v5-entry input, .v5-trait select) {
+    width: 100%;
+    min-width: 0;
+    color: var(--sheet-ink);
+    background: var(--sheet-input);
+    border: 1px solid var(--sheet-rule-soft);
+    border-radius: 4px;
+    font: 13px/1.4 var(--sheet-body-font);
+    padding: 7px 8px;
+    color-scheme: dark;
+  }
+  .v5-entry input::placeholder {
+    color: #97aabb;
+    opacity: 1;
+  }
+  .v5-totals {
+    padding: 10px 14px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: var(--sheet-ink);
+    background: #182c38;
+    border-left: 2px solid var(--sheet-ui-accent);
+  }
+  .v5-totals b {
+    color: #ffa4b2;
+    margin-left: 0.5em;
+    font-variant-numeric: tabular-nums;
+  }
+  .v5-matches {
+    grid-column: 2/-1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .sheet-pages-vampiro .sheet-group:has(.v5-discipline) {
+    container-type: inline-size;
+  }
+  @container (max-width:310px) {
+    .v5-discipline {
+      grid-template-columns: 1fr;
+      gap: 1px;
+    }
+  }
+  @container (max-width:640px) {
+    .v5-trait {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 6px 10px;
+    }
+    .v5-trait .v5-entry {
+      grid-column: 1/-1;
+      grid-row: 2;
+    }
+    .v5-matches {
+      grid-column: 1/-1;
+    }
+    .v5-trait > div:first-child {
+      min-width: 0;
+    }
+  }
+}
+@media print {
+  .v5-entry :is(input, a),
+  .v5-help,
+  .v5-matches,
+  .v5-trait select {
+    display: none;
+  }
+  .v5-print {
+    display: block;
+    width: 100%;
+    min-height: 4mm;
+    font-size: 8pt;
+    line-height: 1.15;
+    border-bottom: 1px solid #bbb;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+  }
+  .v5-skill .v5-print:empty {
+    display: none;
+  }
+  .v5-skill .v5-print {
+    font-size: 7pt;
+    font-style: italic;
+    min-height: 3mm;
+  }
+  .v5-totals {
+    font-size: 8pt;
+  }
+  .v5-power,
+  .v5-trait,
+  .v5-discipline {
+    font-size: 8pt;
+    gap: 2mm;
+    break-inside: avoid;
+  }
+  .v5-trait {
+    grid-template-columns: 30mm minmax(0, 1fr) auto;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-section {
+    margin-top: 1.5mm;
+  }
+  .sheet-pages-vampiro .sheet-column {
+    gap: 1mm;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-section > h4 {
+    font-size: 12pt;
+    margin: 0 0 1mm;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-group legend {
+    font-size: 9pt;
+    padding-bottom: 0.5mm;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-field {
+    min-height: 4mm;
+    padding: 0.2mm 0;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-field-notes label {
+    margin: 0 0 0.5mm;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-print-notes {
+    min-height: 12mm;
+    padding: 0.5mm;
+    line-height: 1.2;
+  }
+  .character-sheet
+    .sheet-pages-vampiro
+    .sheet-paper
+    .sheet-field-compact
+    .sheet-print-notes {
+    min-height: 6mm;
+  }
+}
+.v5-index {
+  display: grid;
+  gap: 16px;
+  line-height: 1.65;
+}
+.v5-index p {
+  margin: 0;
+}
+@media screen {
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-reference-link svg {
+    color: #ff9faf;
+    opacity: 0.8;
+  }
+  .sheet-pages-vampiro .sheet-group:has(.v5-skill) {
+    container-type: inline-size;
+  }
+  @container (max-width:255px) {
+    .character-sheet .sheet-pages-vampiro .sheet-paper .v5-skill .sheet-field {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 5px;
+    }
+    .v5-skill .sheet-field .sheet-rating {
+      max-width: 100%;
+    }
+  }
+  @container (max-width:410px) {
+    .v5-trait {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 4px;
+    }
+    .v5-trait .sheet-field {
+      justify-content: flex-start;
+    }
+    .v5-totals {
+      gap: 5px 14px;
+      font-size: 12px;
+      padding: 8px;
+    }
+    .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-field-text {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 4px;
+    }
+    .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-field-text input {
+      width: 100%;
+      flex: auto;
+    }
+  }
+}
+@media print {
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-field-text input {
+    display: none;
+  }
+  .sheet-pages-vampiro .sheet-field-text .v5-print {
+    border: none;
+    min-height: 0;
+    flex: 1;
+  }
+  .sheet-pages-vampiro .sheet-paper .sheet-paper-header {
+    margin-bottom: 0;
+    padding-bottom: 1mm;
+  }
+  .sheet-pages-vampiro .sheet-paper .sheet-paper-header h3 {
+    font-size: 21pt;
+    margin: 0;
+  }
+  .sheet-pages-vampiro .sheet-paper .sheet-paper-header p {
+    margin: 1mm;
+  }
+  .character-sheet
+    .sheet-pages-vampiro
+    .sheet-paper:nth-of-type(2)
+    .sheet-print-notes {
+    min-height: 20mm;
+  }
+  .character-sheet
+    .sheet-pages-vampiro
+    .sheet-paper:nth-of-type(2)
+    .sheet-field-compact
+    .sheet-print-notes {
+    min-height: 10mm;
+  }
+  .character-sheet
+    .sheet-pages-vampiro
+    .sheet-paper
+    .sheet-group:has(.sheet-field-notes) {
+    break-inside: auto;
+  }
+}
+@media screen {
+  @container (max-width:700px) {
+    .sheet-pages-vampiro .sheet-column:has(.v5-discipline) {
+      display: contents;
+    }
+    .sheet-pages-vampiro
+      .sheet-column:has(.v5-discipline)
+      .sheet-group:nth-child(2) {
+      order: 1;
+    }
+    .sheet-pages-vampiro
+      .sheet-column:has(.v5-discipline)
+      .sheet-group:nth-child(3) {
+      order: 2;
+    }
+  }
+}
+@media print {
+  .character-sheet .sheet-pages-vampiro .sheet-paper:first-of-type {
+    padding-top: 3mm;
+    padding-bottom: 2mm;
+  }
+  .character-sheet .sheet-pages-vampiro .sheet-paper .sheet-paper-footer {
+    margin-top: 1.5mm;
+    padding-top: 1mm;
+  }
+  .v5-skill .sheet-field {
+    border-bottom: 1px dotted #bbb;
+  }
+  .v5-power .v5-print {
+    min-height: 3.7mm;
+  }
+}

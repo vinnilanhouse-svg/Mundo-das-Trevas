@@ -31,6 +31,15 @@ function entry(values) {
   };
 }
 
+export function optionKeywords(section) {
+  if (section.specialties) return section.specialties.join(" ");
+  return (
+    section.traits
+      ?.map(({ name, kind, clan }) => [name, kind, clan].join(" "))
+      .join(" ") || ""
+  );
+}
+
 // Build once from published content, never from private character sheets or localStorage.
 export function createArchiveIndex(systems) {
   return systems.flatMap((system) => {
@@ -47,6 +56,7 @@ export function createArchiveIndex(systems) {
       groups.get(key).push(section);
       const power = section.power;
       const text = [
+        optionKeywords(section),
         section.intro,
         section.body,
         power?.family,

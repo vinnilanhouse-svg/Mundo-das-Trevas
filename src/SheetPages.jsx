@@ -1,4 +1,6 @@
-import React from "react";
+import React, { useMemo } from "react";
+import { VampireBlock, VampireHelp } from "./VampireFields.jsx";
+import { vampireOptions } from "./vampire-options.js";
 import { getSheetLayout } from "./sheet-layout.js";
 import { SheetEmblem } from "./SheetEmblem.jsx";
 import { SheetGlyph, SheetAstralScale } from "./SheetGlyph.jsx";
@@ -157,19 +159,30 @@ function SheetField({
           )}
         </>
       ) : (
-        <input
-          id={controlId}
-          maxLength={500}
-          value={value}
-          onChange={(event) => onChange(field.id, event.target.value)}
-        />
+        <>
+          <input
+            id={controlId}
+            maxLength={500}
+            value={value}
+            onChange={(event) => onChange(field.id, event.target.value)}
+          />
+          {systemId === "vampiro" && (
+            <span className="v5-print" aria-hidden="true">
+              {value}
+            </span>
+          )}
+        </>
       )}
     </div>
   );
 }
 
 export function SheetPages({ system, values, onChange, references }) {
-  const layout = getSheetLayout(system);
+  const layout = useMemo(() => getSheetLayout(system), [system]);
+  const options = useMemo(
+    () => (system.id === "vampiro" ? vampireOptions(system) : null),
+    [system],
+  );
   const illustrated = system.id !== "changeling";
   return (
     <div
@@ -181,6 +194,13 @@ export function SheetPages({ system, values, onChange, references }) {
         mostram o valor registrado; dano e condições ficam nos campos próprios.{" "}
         Os nomes e títulos com seta abrem as explicações no acervo.
       </p>
+      {options && (
+        <datalist id="v5-disciplines">
+          {[...options.disciplines.values()].map(({ article }) => (
+            <option key={article.id} value={article.powerFamily} />
+          ))}
+        </datalist>
+      )}
       {layout.pages.map((page, index) => (
         <section
           key={page.title}
@@ -222,6 +242,7 @@ export function SheetPages({ system, values, onChange, references }) {
                   {section.title}
                 </ReferenceLink>
               </h4>
+              {options && <VampireHelp title={section.title} />}
               <div
                 className="sheet-section-columns"
                 style={{
@@ -261,30 +282,42 @@ export function SheetPages({ system, values, onChange, references }) {
                           block.fields.some(
                             (f) => f.id === "recursos-magicos-quintessencia",
                           ) && <SheetAstralScale />}
-                        {block.fields.map((field) => (
-                          <SheetField
-                            key={field.id}
-                            field={field}
-                            value={values[field.id]}
+                        {options && block.variant ? (
+                          <VampireBlock
+                            block={block}
+                            options={options}
+                            values={values}
                             onChange={onChange}
-                            compact={block.compact}
-                            primary={index === 0}
-                            hideLabel={
-                              Boolean(block.title) && block.fields.length === 1
-                            }
-                            systemId={system.id}
-                            reference={references.field(
-                              field,
-                              block.title,
-                              section.title,
-                            )}
-                            noteLinks={
-                              field.kind === "notes"
-                                ? references.inNotes(field, values[field.id])
-                                : []
-                            }
+                            Rating={SheetField}
+                            references={references}
                           />
-                        ))}
+                        ) : (
+                          block.fields.map((field) => (
+                            <SheetField
+                              key={field.id}
+                              field={field}
+                              value={values[field.id]}
+                              onChange={onChange}
+                              compact={block.compact}
+                              primary={index === 0}
+                              hideLabel={
+                                Boolean(block.title) &&
+                                block.fields.length === 1
+                              }
+                              systemId={system.id}
+                              reference={references.field(
+                                field,
+                                block.title,
+                                section.title,
+                              )}
+                              noteLinks={
+                                field.kind === "notes"
+                                  ? references.inNotes(field, values[field.id])
+                                  : []
+                              }
+                            />
+                          ))
+                        )}
                       </fieldset>
                     ))}
                   </div>

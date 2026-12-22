@@ -25,6 +25,15 @@ const experience = (title) => ({ Experiência: T(title) });
 export const sheetReferencePolicy = {
   vampiro: {
     groups: {
+      Especializações: G("Especializações"),
+      "Disciplinas individuais": G("Disciplinas"),
+      "Níveis de Disciplinas": G("Disciplinas"),
+      "Vantagens e desvantagens": G("Vantagens e desvantagens"),
+      "Pontos de traços": T("Vantagens e Defeitos"),
+      "Efeitos da Potência de Sangue": T("Potência de Sangue e Geração"),
+      Biografia: S("Identidade e conceito"),
+      Descrição: S("Vantagens e notas"),
+      Ressonância: T("Alimentação e Ressonância"),
       Identidade: S("Identidade e conceito"),
       Antecedentes: G("Antecedentes"),
       "Qualidades e Defeitos": T("Vantagens e Defeitos"),
@@ -36,6 +45,8 @@ export const sheetReferencePolicy = {
       Anotações: S("Vantagens e notas"),
     },
     fields: {
+      "principios-da-cronica": T("Humanidade, Convicções e Pilares"),
+      "perdicao-do-cla": G("Clãs — disciplinas e perdições"),
       "identidade-cla": G("Clãs", "lore"),
       "identidade-senhor": S("Origem e sangue"),
       "identidade-geracao": T("Potência de Sangue e Geração"),
@@ -60,7 +71,7 @@ export const sheetReferencePolicy = {
       Disciplinas: G("Disciplinas"),
       "Sangue e condição": G("Sangue e humanidade"),
       "Convicções e vínculos": T("Humanidade, Convicções e Pilares"),
-      "Vantagens e trajetória": S("Vantagens e notas"),
+      "Sangue e trajetória": S("Trilhas e recursos"),
     },
   },
   changeling: {

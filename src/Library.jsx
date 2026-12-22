@@ -1,4 +1,11 @@
 import React, { useEffect, useState } from "react";
+import { optionKeywords } from "./archive-search.js";
+import {
+  VampireTopics,
+  VampireIndex,
+  VampireArticle,
+} from "./VampireTopics.jsx";
+import { specialtiesGroup, traitsGroup } from "./vampire-options.js";
 import sources from "./sources.json";
 import { DocumentReader, SourceText } from "./Documents.jsx";
 import { documents } from "./document-data.js";
@@ -43,7 +50,11 @@ export function SystemLibrary({ system, route }) {
   useEffect(() => {
     const entry = referenceForRoute(system, route, documents);
     if (entry) recordVisit(entry);
-    if (route.split("/")[4] && route.split("/")[3] !== "documentos" && !route.includes("/ficha/campo/")) {
+    if (
+      route.split("/")[4] &&
+      route.split("/")[3] !== "documentos" &&
+      !route.includes("/ficha/campo/")
+    ) {
       const frame = requestAnimationFrame(() =>
         document
           .querySelector(".library-article")
@@ -78,7 +89,12 @@ export function SystemLibrary({ system, route }) {
     : [];
   const groups = [...new Set(sections.map((s) => s.group))];
   const linkedGroup = routeGroup(route, sections);
-  const activeTopicGroup = linkedGroup || topicGroup;
+  // The previous selection can still be in state on the first render of another area.
+  const activeTopicGroup =
+    linkedGroup || (groups.includes(topicGroup) ? topicGroup : null);
+  const vampireIndex =
+    system.id === "vampiro" &&
+    [specialtiesGroup, traitsGroup].includes(activeTopicGroup);
   const filtered = sections.filter(
     (s) =>
       ((linkedGroup || group) === "all" ||
@@ -87,7 +103,7 @@ export function SystemLibrary({ system, route }) {
         (s.power && String(s.power.level) === powerLevel)) &&
       (powerBranch === "all" || s.power?.branch === powerBranch) &&
       normalize(
-        `${s.title} ${s.body} ${s.group} ${s.edition} ${searchableRules(s.power)}`,
+        `${s.title} ${s.body} ${s.group} ${s.edition} ${optionKeywords(s)} ${searchableRules(s.power)}`,
       ).includes(normalize(query)),
   );
   const arcanoiDirectory =
@@ -241,7 +257,7 @@ export function SystemLibrary({ system, route }) {
                     </select>
                   </label>
                 </div>
-                {sections.some((s) => s.power) && (
+                {!vampireIndex && sections.some((s) => s.power) && (
                   <div className="power-filters">
                     <label>
                       Nível
@@ -300,7 +316,7 @@ export function SystemLibrary({ system, route }) {
                               article?.id === s.id ? "page" : undefined
                             }
                           >
-                            {s.title}
+                            {system.id === "vampiro" ? shortTopic(s) : s.title}
                             <small>{s.edition}</small>
                           </a>
                         ))}
@@ -330,6 +346,9 @@ export function SystemLibrary({ system, route }) {
                     <div className="article-body">
                       <RollText text={article.body} />
                     </div>
+                  )}
+                  {system.id === "vampiro" && (
+                    <VampireArticle article={article} />
                   )}
                   {arcanoiDirectory && article.id === arcanoiDirectory.id && (
                     <ArcanoiDirectory system={system} base={base} />
@@ -364,7 +383,19 @@ export function SystemLibrary({ system, route }) {
                     ← Todas as categorias
                   </button>
                   <h2>{activeTopicGroup}</h2>
-                  <p>Escolha o tópico que deseja consultar.</p>
+                  {vampireIndex ? (
+                    <VampireIndex
+                      group={activeTopicGroup}
+                      sections={sections}
+                      query={query}
+                      onQuery={setQuery}
+                    />
+                  ) : (
+                    <p>Escolha o tópico que deseja consultar.</p>
+                  )}
+                  {vampireIndex && !filtered.length && (
+                    <p role="status">Nenhuma opção encontrada.</p>
+                  )}
                   <div className="topic-summary">
                     {filtered
                       .filter((section) => section.group === activeTopicGroup)
@@ -373,8 +404,10 @@ export function SystemLibrary({ system, route }) {
                           href={`${base}/${category.id}/${section.id}`}
                           key={section.id}
                         >
-                          <strong>{section.title}</strong>
-                          <span>Abrir tópico →</span>
+                          <strong>
+                            {vampireIndex ? shortTopic(section) : section.title}
+                          </strong>
+                          <span>{topicLabel(section)} →</span>
                         </a>
                       ))}
                   </div>
@@ -412,25 +445,47 @@ export function SystemLibrary({ system, route }) {
     </div>
   );
 }
+function shortTopic(section) {
+  if (section.skillId) return section.title.replace(/^Especializações de /, "");
+  if (section.traits)
+    return section.title.replace(/^Vantagens e desvantagens · /, "");
+  return section.title;
+}
+
+function topicLabel(section) {
+  if (section.traits)
+    return section.traits.length === 1
+      ? "1 opção"
+      : section.traits.length + " opções";
+  if (section.specialties) return section.specialties.length + " exemplos";
+  return "Abrir tópico";
+}
+
 function WikiDirectory({ system }) {
   const entries = wikiDirectories(system);
   if (!entries.length) return null;
   return (
-    <section className="wiki-directory" aria-label="Wiki de mecânicas — identidades">
-      <h2>Identidades e suas mecânicas</h2>
-      <p>
-        Consulte benefícios, limitações e regras de cada grupo, com a fonte e
-        as páginas do PDF. Opções e variantes mantêm a identificação do livro.
-      </p>
-      <nav className="topic-summary" aria-label="Índices de identidades">
-        {entries.map((entry) => (
-          <a href={entry.href} key={entry.group}>
-            <strong>{entry.title}</strong>
-            <span>{entry.count} entradas →</span>
-          </a>
-        ))}
-      </nav>
-    </section>
+    <>
+      {system.id === "vampiro" && <VampireTopics />}
+      <section
+        className="wiki-directory"
+        aria-label="Wiki de mecânicas — identidades"
+      >
+        <h2>Identidades e suas mecânicas</h2>
+        <p>
+          Consulte benefícios, limitações e regras de cada grupo, com a fonte e
+          as páginas do PDF. Opções e variantes mantêm a identificação do livro.
+        </p>
+        <nav className="topic-summary" aria-label="Índices de identidades">
+          {entries.map((entry) => (
+            <a href={entry.href} key={entry.group}>
+              <strong>{entry.title}</strong>
+              <span>{entry.count} entradas →</span>
+            </a>
+          ))}
+        </nav>
+      </section>
+    </>
   );
 }
 function ArcanoiDirectory({ system, base }) {

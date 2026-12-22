@@ -46,24 +46,55 @@ const steps = {
     "attributes",
     "skills",
     [
+      "Escolha especializações",
+      "Adicione uma a cada Habilidade adquirida entre Ciência, Erudição, Ofícios e Performance. Escolha mais uma livre e confira a do predador. Só uma se aplica por rolagem.",
+      [
+        ["Ciência", "especializacao-habilidades-mentais-ciencia"],
+        ["Erudição", "especializacao-habilidades-mentais-erudicao"],
+        ["Ofícios", "especializacao-habilidades-fisicas-oficios"],
+        ["Performance", "especializacao-habilidades-sociais-performance"],
+      ],
+      "Especializações",
+    ],
+    [
       "Escolha como caçar",
       "Registre as Disciplinas do clã e um poder por nível adquirido. Se houver um tipo de predador, aplique as mudanças que ele concede.",
       [
-        ["Disciplinas", "disciplinas-disciplinas-e-niveis"],
-        ["Poderes", "disciplinas-poderes-e-fontes"],
+        ["Disciplinas", "disciplina-1-nome"],
+        ["Poderes", "disciplina-1-poder-1"],
         ["Predador", "identidade-predador"],
       ],
     ],
-    advantages,
+    [
+      "Escolha vantagens e desvantagens",
+      "Distribua 7 pontos de Vantagens entre Antecedentes e Qualidades e registre pelo menos 2 pontos de Defeitos. Confira as opções disponíveis com o Narrador.",
+      [["Traços e pontos", "traco-1-nome"], background, traits],
+      "Vantagens e Defeitos",
+    ],
     [
       "Crie os vínculos",
       "Associe cada Convicção a um Pilar mortal. Descreva suas relações na coterie e confira a Humanidade e a Fome iniciais da crônica.",
       [
+        ["Princípios", "principios-da-cronica"],
+        ["Perdição", "perdicao-do-cla"],
         ["Convicções", "conviccoes-e-vinculos-conviccoes"],
         ["Pilares", "conviccoes-e-vinculos-pilares"],
         ["Humanidade", "condicao-humanidade"],
         ["Fome", "sangue-fome"],
+        ["Ressonância", "sangue-ressonancia"],
       ],
+    ],
+    [
+      "Complete a história e o sangue",
+      "Registre as datas da vida mortal e do Abraço, a aparência e os vínculos. Confira os efeitos da Potência de Sangue e anote a experiência total e a gasta.",
+      [
+        ["Biografia", "idade-verdadeira"],
+        ["Aparência", "aparencia"],
+        history,
+        ["Efeitos do sangue", "potencia-surto-de-sangue"],
+        ["Experiência", "experiencia-experiencia-total"],
+      ],
+      "Potência de Sangue e Geração",
     ],
   ],
   cacador: [
@@ -310,12 +341,7 @@ export function creationGuide(system, references) {
   return steps[system.id].map((step) => {
     const [title, text, fields, article] =
       typeof step === "string" ? distribution(step === "attributes") : step;
-    const topic =
-      step === advantages
-        ? system.id === "vampiro"
-          ? "Vantagens e Defeitos"
-          : "Criação — roteiro"
-        : article;
+    const topic = step === advantages ? "Criação — roteiro" : article;
     const rule =
       topic &&
       system.sections.find(

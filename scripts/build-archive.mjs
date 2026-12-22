@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir, rm } from "node:fs/promises";
+import { readFile, writeFile, mkdir, rm, readdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { resolve } from "node:path";
@@ -13,9 +13,9 @@ export async function buildArchive(
   );
   const dataDir = resolve(root, "public/data/archive");
   const generated = resolve(root, "src/generated");
-  await rm(dataDir, { recursive: true, force: true });
   await mkdir(dataDir, { recursive: true });
   await mkdir(generated, { recursive: true });
+  const previous = await readdir(dataDir);
   const catalog = [];
   const routes = new Set();
   const assets = [];
@@ -50,6 +50,15 @@ export async function buildArchive(
     resolve(generated, "analytics-routes.json"),
     JSON.stringify([...routes]),
   );
+  // Keep the directory monitored by Vite and retire only obsolete generated files.
+  const current = new Set(assets.map(({ filename }) => filename));
+  for (const filename of previous) {
+    if (
+      /^[a-z0-9-]+\.[0-9a-f]{12}\.json$/.test(filename) &&
+      !current.has(filename)
+    )
+      await rm(resolve(dataDir, filename), { force: true });
+  }
   return { catalog, assets };
 }
 
